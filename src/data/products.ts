@@ -106,10 +106,10 @@ export const products: Product[] = [
     category: 'free',
     price: 'Free & Open Source',
     status: 'available',
-    description: 'The open-source personal AI agent platform with ~394K GitHub stars. Install with one command, then customize with skills, tools, and integrations. The 2.0 line (v2026.8.1–v2026.11.4) adds guided setup, a rebuilt Control UI, and Shared Cloud Sessions. Fresh xAI / Grok setup defaults to Grok 4.7: `openclaw models set xai/grok-4.7`. When your OpenAI account has GPT-6 Astra, switch with `openclaw models set openai/gpt-6-astra`. Local Muse Glimmer: `ollama launch openclaw --model muse-glimmer` — see /apps/models/muse-glimmer. Let Claude Code or Codex talk to OpenClaw channels with `openclaw mcp serve`. Add skills and plugins from ClawHub: `openclaw skills install @owner/slug` and `openclaw plugins install clawhub:<package>`. Add a local tool-call firewall with Harden AIF: `aif configure --agent openclaw --validate`. Grok Bot is a hosted xAI teammate, not an OpenClaw skill — compare at /blog/grok-bot-vs-openclaw. Runs locally or in the cloud. Your data stays yours — no vendor lock-in, no subscriptions, no limits.',
+    description: 'The open-source personal AI agent platform with ~395.5K GitHub stars. Install with one command, then customize with skills, tools, and integrations. The 2.0 line (v2026.8.1–v2026.11.12) adds guided setup, a rebuilt Control UI, and Shared Cloud Sessions. npm latest is v2026.11.12 — 11.10 turned on Deep Research by default, added opt-in Knowledge memory (plugins.slots.memory = "knowledge"), and Control UI Browser handoff (Take control / Release control). Fresh xAI / Grok setup defaults to Grok 4.7: openclaw models set xai/grok-4.7. When your OpenAI account has GPT-6 Astra, switch with openclaw models set openai/gpt-6-astra (family: openai/gpt-6.2-astra / openai/gpt-6.2-sol). Local Muse Glimmer: ollama launch openclaw --model muse-glimmer — see /apps/models/muse-glimmer. Let Claude Code or Codex talk to OpenClaw channels with openclaw mcp serve. Add skills and plugins from ClawHub: openclaw skills install @owner/slug and openclaw plugins install clawhub:<package>. Add a local tool-call firewall with Harden AIF: aif configure --agent openclaw --validate. Grok Bot is a hosted xAI teammate, not an OpenClaw skill — compare at /blog/grok-bot-vs-openclaw. Runs locally or in the cloud. Your data stays yours — no vendor lock-in, no subscriptions, no limits.',
     features: [
       'One-command install: ollama launch openclaw',
-      '~394K GitHub stars — largest AI agent community',
+      '~395.5K GitHub stars — largest AI agent community',
       'ClawHub registry: openclaw skills install / openclaw plugins install clawhub:',
       'Works with any LLM: local (Ollama) or cloud (Grok 4.7, GPT-6 Astra, Claude)',
       'Local Muse Glimmer: ollama launch openclaw --model muse-glimmer',
@@ -117,7 +117,8 @@ export const products: Product[] = [
       'Switch to Astra: openclaw models set openai/gpt-6-astra',
       'Claude Code / Codex bridge: openclaw mcp serve',
       'Local firewall: Harden AIF (`aif configure --agent openclaw --validate`)',
-      'v2026.11.4 npm latest (patch on the 2.0 line)',
+      'Full privacy: runs 100% on your hardware',
+      'v2026.11.12 npm latest (Deep Research / Knowledge / Browser handoff)',
     ],
     screenshots: [
       '/images/products/openclaw/screenshot-1.webp',
@@ -1087,7 +1088,7 @@ export const products: Product[] = [
     category: 'skills',
     price: 'Free local CLI',
     status: 'available',
-    description: 'Harden AIF (Agentic Integrity Foundation) is a local-first firewall for coding-agent tool calls. On CanFly.ai we pin OpenClaw with `aif configure --agent openclaw --validate`. OpenClaw and Hermes use a bridge process with block-and-steer: unsafe covered actions stop before they run, and AIF suggests a safer next step. Claude Code, Codex, Cursor, Antigravity CLI, and Kiro use native hooks. Official docs last checked OpenClaw 2026.7.1-2 on 2026-08-26 — re-validate on today\'s host (v2026.9.5). This is not AgentWard and not a ClawHub skill page.',
+    description: 'Harden AIF (Agentic Integrity Foundation) is a local-first firewall for coding-agent tool calls. On CanFly.ai we pin OpenClaw with `aif configure --agent openclaw --validate`. OpenClaw and Hermes use a bridge process with block-and-steer: unsafe covered actions stop before they run, and AIF suggests a safer next step. Claude Code, Codex, Cursor, Antigravity CLI, and Kiro use native hooks. Official docs last checked OpenClaw 2026.7.1-2 on 2026-08-26 — re-validate on today\'s host (v2026.11.12). This is not AgentWard and not a ClawHub skill page.',
     features: [
       'Official install: curl -fsSL https://aif.harden.run/install.sh | sh',
       'OpenClaw pin: aif configure --agent openclaw --validate',
@@ -1143,7 +1144,7 @@ export const products: Product[] = [
     category: 'skills',
     price: 'Free public registry',
     status: 'available',
-    description: 'ClawHub is the public registry for OpenClaw skills and plugins. On CanFly.ai we pin native OpenClaw commands: `openclaw skills install @owner/slug` and `openclaw plugins install clawhub:<package>` (the `clawhub:` prefix works on every current host, including v2026.11.4). Read a NVIDIA Skill Card with `openclaw skills verify @owner/slug --card`. The separate `clawhub` CLI (`npm i -g clawhub`) is for login, publish, and uninstall — `clawhub install` writes `./skills` under the current directory, not the OpenClaw workspace. Not Firecrawl, not Tavily, not the NVIDIA skills catalog, and not the 15-pack Agent Skills tutorial.',
+    description: 'ClawHub is the public registry for OpenClaw skills and plugins. On CanFly.ai we pin native OpenClaw commands: `openclaw skills install @owner/slug` and `openclaw plugins install clawhub:<package>` (the `clawhub:` prefix works on every current host, including v2026.11.12). Read a NVIDIA Skill Card with `openclaw skills verify @owner/slug --card`. The separate `clawhub` CLI (`npm i -g clawhub`) is for login, publish, and uninstall — `clawhub install` writes `./skills` under the current directory, not the OpenClaw workspace. Not Firecrawl, not Tavily, not the NVIDIA skills catalog, and not the 15-pack Agent Skills tutorial.',
     features: [
       'Skills pin: openclaw skills search / openclaw skills install @openclaw/demo',
       'Plugins pin: openclaw plugins install clawhub:<package>',
