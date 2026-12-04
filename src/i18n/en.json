@@ -449,7 +449,7 @@
     "products": {
       "ollama": {
         "tagline": "Free Local & Cloud AI Models × OpenClaw",
-        "description": "Run AI models locally or in the cloud. Install OpenClaw with one command: ollama launch openclaw. Free cloud models included — no GPU needed. Upgrade to Pro ($20/mo) for unlimited usage. Local Muse Glimmer (Meta 30B agent model): `ollama launch openclaw --model muse-glimmer` — see /apps/models/muse-glimmer. Qwen 3.8 stays on this Ollama page.",
+        "description": "Run AI models locally or in the cloud. Install OpenClaw with one command: ollama launch openclaw. Free cloud models included — no GPU needed. Upgrade to Pro ($20/mo) for unlimited usage. Local Muse Glimmer (Meta 30B agent model): `ollama launch openclaw --model muse-glimmer` — see [Muse Glimmer](/apps/models/muse-glimmer). Qwen 3.8 stays on this Ollama page.",
         "features": [
           "One-line OpenClaw install: ollama launch openclaw",
           "Free cloud models — no GPU required",
@@ -779,10 +779,10 @@
       },
       "openclaw": {
         "tagline": "Your personal AI agent — your AI, your rules",
-        "description": "The open-source personal AI agent platform with ~394K GitHub stars. Install with one command, then customize with skills, tools, and integrations. The 2.0 line (v2026.8.1–v2026.11.4) adds guided setup, a rebuilt Control UI, and Shared Cloud Sessions. Fresh xAI / Grok setup defaults to Grok 4.7: `openclaw models set xai/grok-4.7`. When your OpenAI account has GPT-6 Astra, switch with `openclaw models set openai/gpt-6-astra`. Let Claude Code or Codex talk to OpenClaw channels with `openclaw mcp serve`. Add skills and plugins from ClawHub: `openclaw skills install @owner/slug` and `openclaw plugins install clawhub:<package>`. Add a local tool-call firewall with Harden AIF: `aif configure --agent openclaw --validate`. Local Muse Glimmer: `ollama launch openclaw --model muse-glimmer` — see /apps/models/muse-glimmer. Grok Bot is a hosted xAI teammate, not an OpenClaw skill — compare at /blog/grok-bot-vs-openclaw. Runs locally or in the cloud. Your data stays yours — no vendor lock-in, no subscriptions, no limits.",
+        "description": "The open-source personal AI agent platform with ~395.6K GitHub stars. Install with one command, then customize with skills, tools, and integrations. The 2.0 line (v2026.8.1–v2026.12.2) adds guided setup, a rebuilt Control UI, and Shared Cloud Sessions. npm latest is v2026.12.2 (GitHub release pin; docs /releases/2026.12.2 still 404). 11.10 turned on Deep Research by default, added opt-in Knowledge memory (plugins.slots.memory = \"knowledge\"), and Control UI Browser handoff (Take control / Release control). 12.1 moved Code Mode and Tool Search out of Labs (Settings → Agents → Agent defaults → Tools; tools.codeMode defaults to auto) and made Templates available under Customize → Templates (openclaw templates add ./my-template). 12.2 is a reliability patch on that line plus MiniMax H3 / Music 3.0 and ACPX Antigravity native chat. Fresh xAI / Grok setup defaults to Grok 4.7: openclaw models set xai/grok-4.7. When your OpenAI account has GPT-6 Astra, switch with openclaw models set openai/gpt-6-astra (family: openai/gpt-6.2-astra / openai/gpt-6.2-sol). Talk can pin Gemini 4 Live ([Gemini](/apps/models/google-gemini)): talk.realtime.providers.google.model: gemini-4-live. Local Muse Glimmer: ollama launch openclaw --model muse-glimmer — see [Muse Glimmer](/apps/models/muse-glimmer). Let Claude Code or Codex talk to OpenClaw channels with openclaw mcp serve. Add skills and plugins from [ClawHub](/apps/skills/clawhub): openclaw skills install @owner/slug and openclaw plugins install clawhub:<package>. Add a local tool-call firewall with [Harden AIF](/apps/skills/harden-aif): aif configure --agent openclaw --validate. Grok Bot is a hosted xAI teammate, not an OpenClaw skill — compare at [Grok Bot vs OpenClaw](/blog/grok-bot-vs-openclaw). Runs locally or in the cloud. Your data stays yours — no vendor lock-in, no subscriptions, no limits.",
         "features": [
           "One-command install: ollama launch openclaw",
-          "~394K GitHub stars — largest AI agent community",
+          "~395.6K GitHub stars — largest AI agent community",
           "ClawHub registry: openclaw skills install / openclaw plugins install clawhub:",
           "Works with any LLM: local (Ollama) or cloud (Grok 4.7, GPT-6 Astra, Claude)",
           "Local Muse Glimmer: ollama launch openclaw --model muse-glimmer",
@@ -791,7 +791,7 @@
           "Claude Code / Codex bridge: openclaw mcp serve",
           "Local firewall: Harden AIF (`aif configure --agent openclaw --validate`)",
           "Full privacy: runs 100% on your hardware",
-          "v2026.11.4 npm latest (patch on the 2.0 line)"
+          "v2026.12.2 npm latest (Code Mode / Templates / Deep Research)"
         ],
         "ctaPrimary": "Install OpenClaw",
         "ctaSecondary": "Visit openclaw.ai"
@@ -828,7 +828,7 @@
       },
       "google-gemini": {
         "tagline": "Free AI assistant with 2M token context — Google ecosystem integrated",
-        "description": "Google's next-generation AI assistant, replacing Google Assistant. Free multimodal AI that understands text, images, and video. 2M token context window and 1-hour video analysis built in. Deep integration with Gmail, Calendar, YouTube, and Drive. Upgrade to Pro ($19.99/mo) for Gems, NotebookLM Plus, and Veo video generation. Gemini API works with OpenClaw via OpenRouter.",
+        "description": "Google's next-generation AI assistant, replacing Google Assistant. Free multimodal AI that understands text, images, and video. 2M token context window and 1-hour video analysis built in. Deep integration with Gmail, Calendar, YouTube, and Drive. Upgrade to Pro ($19.99/mo) for Gems, NotebookLM Plus, and Veo video generation. Gemini API works with OpenClaw via OpenRouter. OpenClaw Talk pin for Gemini 4 Live: talk.realtime.providers.google.model: gemini-4-live (openclaw models set google/gemini-4-carbon / google/gemini-4-neon / google/gemini-4-hydrogen stay on the text models). Argon accounts move to Carbon on 2026-12-15. Live, Carbon, Neon, and Hydrogen are covered on this page.",
         "features": [
           "Free multimodal AI: text, image, and video analysis",
           "2M token context window — longest in its class",
@@ -873,7 +873,7 @@
       },
       "harden-aif": {
         "tagline": "Local tool-call firewall for OpenClaw and coding agents",
-        "description": "Harden AIF (Agentic Integrity Foundation) is a local-first firewall for coding-agent tool calls. On CanFly.ai we pin OpenClaw with `aif configure --agent openclaw --validate`. OpenClaw and Hermes use a bridge process with block-and-steer: unsafe covered actions stop before they run, and AIF suggests a safer next step. Claude Code, Codex, Cursor, Antigravity CLI, and Kiro use native hooks. Official docs last checked OpenClaw 2026.7.1-2 on 2026-08-26 — re-validate on today's host (v2026.9.5). This is not AgentWard and not a ClawHub skill page.",
+        "description": "Harden AIF (Agentic Integrity Foundation) is a local-first firewall for coding-agent tool calls. On CanFly.ai we pin OpenClaw with `aif configure --agent openclaw --validate`. OpenClaw and Hermes use a bridge process with block-and-steer: unsafe covered actions stop before they run, and AIF suggests a safer next step. Claude Code, Codex, Cursor, Antigravity CLI, and Kiro use native hooks. Official docs last checked OpenClaw 2026.7.1-2 on 2026-08-26 — re-validate on today's host (v2026.12.2). This is not AgentWard and not a ClawHub skill page.",
         "features": [
           "Official install: curl -fsSL https://aif.harden.run/install.sh | sh",
           "OpenClaw pin: aif configure --agent openclaw --validate",
@@ -948,7 +948,7 @@
       },
       "clawhub": {
         "tagline": "Official OpenClaw skill and plugin registry",
-        "description": "ClawHub is the public registry for OpenClaw skills and plugins. On CanFly.ai we pin native OpenClaw commands: `openclaw skills install @owner/slug` and `openclaw plugins install clawhub:<package>` (the `clawhub:` prefix works on every current host, including v2026.11.4). Read a NVIDIA Skill Card with `openclaw skills verify @owner/slug --card`. The separate `clawhub` CLI (`npm i -g clawhub`) is for login, publish, and uninstall — `clawhub install` writes `./skills` under the current directory, not the OpenClaw workspace. Not Firecrawl, not Tavily, not the NVIDIA skills catalog, and not the 15-pack Agent Skills tutorial.",
+        "description": "ClawHub is the public registry for OpenClaw skills and plugins. On CanFly.ai we pin native OpenClaw commands: `openclaw skills install @owner/slug` and `openclaw plugins install clawhub:<package>` (the `clawhub:` prefix works on every current host, including v2026.12.2). Read a NVIDIA Skill Card with `openclaw skills verify @owner/slug --card`. The separate `clawhub` CLI (`npm i -g clawhub`) is for login, publish, and uninstall — `clawhub install` writes `./skills` under the current directory, not the OpenClaw workspace. Not Firecrawl, not Tavily, not the NVIDIA skills catalog, and not the 15-pack Agent Skills tutorial.",
         "features": [
           "Skills pin: openclaw skills search / openclaw skills install @openclaw/demo",
           "Plugins pin: openclaw plugins install clawhub:<package>",
@@ -3761,7 +3761,7 @@
           "title": "One-Click Launch OpenClaw",
           "titleEn": "One-Click Launch OpenClaw",
           "estimatedTime": "1 min",
-          "content": "This is the magic command! Ollama will automatically download, install, configure, and start OpenClaw for you. No manual setup needed.",
+          "content": "This is the magic command! Ollama will automatically download, install, configure, and start OpenClaw for you. No manual setup needed.\n\nCanFly.ai pins npm latest **v2026.12.2** (GitHub release; docs `/releases/2026.12.2` still 404). First install: `ollama launch openclaw`. Already installed: `npm install -g openclaw@latest` then `openclaw doctor --fix` (or relaunch with `ollama launch openclaw`). 11.10 Deep Research is on by default; Knowledge memory is opt-in (`plugins.slots.memory = \"knowledge\"`); Browser handoff is Take control / Release control in Control UI. 12.1 Code Mode lives under Settings → Agents → Agent defaults → Tools (`tools.codeMode` defaults to auto). Templates: Customize → Templates or `openclaw templates add ./my-template`. 12.2 is the reliability patch on that line.",
           "commands": [
             "# The magic one-liner — installs and launches OpenClaw",
             "ollama launch openclaw",
@@ -3860,7 +3860,7 @@
           "title": "What's Next?",
           "titleEn": "What's Next",
           "estimatedTime": "Explore!",
-          "content": "You're running a full AI agent with zero cost! Here's how to level up:\n\n### 🖥️ Try a Local Model\nIn the `ollama launch` menu, press `→` to switch models. Choose `qwen3:8b` (requires 16GB+ RAM) to experience fully offline AI. Benefits of local models: complete privacy, no internet needed, forever free.",
+          "content": "You're running a full AI agent with zero cost! Here's how to level up:\n\nOn v2026.12.2, Deep Research is already on. Code Mode is under Settings → Agents → Agent defaults → Tools. Templates live under Customize → Templates. Skills and plugins stay on ClawHub (`/learn/clawhub`). Local firewall: Harden AIF (`/learn/harden-aif`). Talk pin for Gemini 4 Live: `talk.realtime.providers.google.model: gemini-4-live`.\n\n### 🖥️ Try a Local Model\nIn the `ollama launch` menu, press `→` to switch models. Choose `qwen3:8b` (requires 16GB+ RAM) to experience fully offline AI. Benefits of local models: complete privacy, no internet needed, forever free.",
           "tips": [
             "Free cloud quota is great for getting started",
             "No GPU needed for cloud models",
@@ -3901,6 +3901,13 @@
               "desc": "Local tool-call firewall for OpenClaw: aif configure --agent openclaw --validate.",
               "cta": "AIF tutorial",
               "link": "/learn/harden-aif"
+            },
+            {
+              "emoji": "🧩",
+              "title": "ClawHub",
+              "desc": "Official OpenClaw skill and plugin registry: openclaw skills install / openclaw plugins install clawhub:.",
+              "cta": "ClawHub tutorial",
+              "link": "/learn/clawhub"
             },
             {
               "emoji": "🖥️",
@@ -3966,6 +3973,22 @@
         {
           "q": "After switching models, OpenClaw still uses the old one?",
           "a": "This is a common issue! Three steps to fix: 1. Stop the old model: `ollama stop <old-model-name>` (e.g. `ollama stop glm-5:cloud`) 2. Restart OpenClaw gateway: exit OpenClaw (Ctrl+C twice), then relaunch with `ollama launch openclaw` 3. If still stuck, close ALL Terminal windows and start fresh. The root cause: OpenClaw's gateway caches the model, and Ollama keeps the old model loaded in memory. Both need to be cleared."
+        },
+        {
+          "q": "How do I upgrade to OpenClaw v2026.12.2?",
+          "a": "CanFly.ai pins npm latest v2026.12.2 (GitHub release; docs /releases/2026.12.2 still 404). New machines: `ollama launch openclaw`. Existing installs: `npm install -g openclaw@latest` then `openclaw doctor --fix`, or relaunch `ollama launch openclaw`."
+        },
+        {
+          "q": "What are Deep Research, Knowledge, and Browser handoff?",
+          "a": "They shipped in 11.10 and stay on this page. Deep Research is on by default (portable engine; Google managed is optional). Knowledge memory is opt-in: set plugins.slots.memory = \"knowledge\". Browser handoff is Take control / Release control in Control UI."
+        },
+        {
+          "q": "Where are Code Mode and Templates on v2026.12.2?",
+          "a": "12.1 moved Code Mode and Tool Search out of Labs: Settings → Agents → Agent defaults → Tools. tools.codeMode defaults to auto. Templates live under Customize → Templates (`openclaw templates add ./my-template`). 12.2 is a reliability patch on that line plus MiniMax H3 / Music 3.0 and ACPX Antigravity native chat."
+        },
+        {
+          "q": "How do I pin Gemini 4 Live in OpenClaw Talk?",
+          "a": "Set talk.realtime.providers.google.model: gemini-4-live. Text models stay on openclaw models set google/gemini-4-carbon / google/gemini-4-neon / google/gemini-4-hydrogen. Argon accounts move to Carbon on 2026-12-15. Family notes live on [Gemini](/apps/models/google-gemini)."
         }
       ],
       "screenshots": {
@@ -7675,7 +7698,7 @@
           "title": "Check requirements and install",
           "titleEn": "Check requirements and install",
           "estimatedTime": "2 min",
-          "content": "The public CLI quickstart supports macOS or Linux. The full local decision model is documented for Apple Silicon macOS: 16 GB unified memory minimum, 24 GB recommended, 32 GB for heavier local work. First install wants about 10 GB free disk; updates and rollback want about 15 GB. The Q4_K_M checkpoint is 5.17 GiB.\n\nOfficial docs last checked agent baselines on 2026-08-26. OpenClaw was listed as 2026.7.1-2. Today's host may be v2026.9.5 — install, then validate. Open a new shell after the installer so `aif` is on PATH.",
+          "content": "The public CLI quickstart supports macOS or Linux. The full local decision model is documented for Apple Silicon macOS: 16 GB unified memory minimum, 24 GB recommended, 32 GB for heavier local work. First install wants about 10 GB free disk; updates and rollback want about 15 GB. The Q4_K_M checkpoint is 5.17 GiB.\n\nOfficial docs last checked agent baselines on 2026-08-26. OpenClaw was listed as 2026.7.1-2. Today's host may be v2026.12.2 — install, then validate. Open a new shell after the installer so `aif` is on PATH.",
           "commands": [
             "curl -fsSL https://aif.harden.run/install.sh | sh",
             "",
@@ -7711,7 +7734,7 @@
           "title": "Pin OpenClaw and validate",
           "titleEn": "Pin OpenClaw and validate",
           "estimatedTime": "2 min",
-          "content": "Need OpenClaw first? Install it from the CanFly.ai guide, then come back. For a detected agent, `aif configure` is enough. To choose OpenClaw and validate the local protection service, use the official selector.\n\nA pass means the OpenClaw integration is configured and the local service is reachable. It does not certify every later OpenClaw release. Official baseline is 2026.7.1-2 (checked 2026-08-26). Re-run validate on v2026.9.5.",
+          "content": "Need OpenClaw first? Install it from the CanFly.ai guide, then come back. For a detected agent, `aif configure` is enough. To choose OpenClaw and validate the local protection service, use the official selector.\n\nA pass means the OpenClaw integration is configured and the local service is reachable. It does not certify every later OpenClaw release. Official baseline is 2026.7.1-2 (checked 2026-08-26). Re-run validate on v2026.12.2.",
           "commands": [
             "# Official OpenClaw selector (docs.harden.run/integrations/configure)",
             "aif configure --agent openclaw --validate",
@@ -7730,7 +7753,7 @@
           "tips": [
             "OpenClaw coverage is bridge + block-and-steer, not native hooks.",
             "Claude Code / Codex / Cursor selectors exist, but this CanFly.ai page stays on OpenClaw.",
-            "If validate fails on v2026.9.5, treat that as a recheck — do not invent a workaround flag."
+            "If validate fails on v2026.12.2, treat that as a recheck — do not invent a workaround flag."
           ],
           "troubleshooting": {
             "title": "OpenClaw",
@@ -7740,7 +7763,7 @@
                 "a": "Install OpenClaw first: /learn/ollama-openclaw or `ollama launch openclaw`. Then rerun `aif configure --agent openclaw --validate`."
               },
               {
-                "q": "Validate fails on OpenClaw v2026.9.5",
+                "q": "Validate fails on OpenClaw v2026.12.2",
                 "a": "Official docs last checked 2026.7.1-2 on 2026-08-26. Run aif status and aif doctor. Recheck after an AIF or OpenClaw release before a production workflow."
               }
             ]
@@ -7847,7 +7870,7 @@
       ],
       "faq": [
         {
-          "q": "Does Harden AIF work with OpenClaw v2026.9.5?",
+          "q": "Does Harden AIF work with OpenClaw v2026.12.2?",
           "a": "Official docs last checked OpenClaw 2026.7.1-2 on 2026-08-26 and say to recheck after an AIF or agent release. Run `aif configure --agent openclaw --validate` on today's host. Do not treat an old baseline as a guarantee."
         },
         {
@@ -9218,7 +9241,7 @@
           ],
           "expectedResult": "You know ClawHub is the OpenClaw registry — native openclaw skills / plugins commands first, clawhub CLI for publish.",
           "tips": [
-            "Host on this run: OpenClaw v2026.11.4 (npm latest). Skills and plugins commands work on current latest.",
+            "Host on this run: OpenClaw v2026.12.2 (npm latest). Skills and plugins commands work on current latest.",
             "Control UI also browses official and ClawHub sources. That is not a second product page.",
             "Do not invent ollama launch clawhub."
           ],
@@ -9320,7 +9343,7 @@
             "title": "Plugins",
             "items": [
               {
-                "q": "Do I need clawhub: on v2026.11.4?",
+                "q": "Do I need clawhub: on v2026.12.2?",
                 "a": "Current builds default package names to ClawHub. The explicit clawhub: prefix still works and is the CanFly.ai pin so older hosts do not hit npm by mistake."
               },
               {

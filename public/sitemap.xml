@@ -1185,5 +1185,63 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- OpenClaw (refresh 2026-12-04, npm latest v2026.12.2) -->
+  <url>
+    <loc>https://canfly.ai/apps/free/openclaw</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/free/openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/free/openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/free/openclaw" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/apps/free/openclaw" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://canfly.ai/zh-tw/apps/free/openclaw</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/free/openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/free/openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/free/openclaw" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://canfly.ai/zh-cn/apps/free/openclaw</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/free/openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/free/openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/free/openclaw" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://canfly.ai/learn/ollama-openclaw</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/ollama-openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/ollama-openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/ollama-openclaw" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/learn/ollama-openclaw" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://canfly.ai/zh-tw/learn/ollama-openclaw</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/ollama-openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/ollama-openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/ollama-openclaw" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://canfly.ai/zh-cn/learn/ollama-openclaw</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/ollama-openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/ollama-openclaw" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/ollama-openclaw" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>
 
