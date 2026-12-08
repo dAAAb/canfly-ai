@@ -35,7 +35,7 @@ export const products: Product[] = [
     category: 'free',
     price: 'Free — $20/mo Pro',
     status: 'available',
-    description: 'Run AI models locally or in the cloud. Install OpenClaw with one command: ollama launch openclaw. Free cloud models included — no GPU needed. Upgrade to Pro ($20/mo) for unlimited usage. Local Muse Glimmer (Meta 30B agent model): `ollama launch openclaw --model muse-glimmer` — see [Muse Glimmer](/apps/models/muse-glimmer). Qwen 3.8 stays on this Ollama page.',
+    description: 'Run AI models locally or in the cloud. Install OpenClaw with one command: ollama launch openclaw. Free cloud models included — no GPU needed. Upgrade to Pro ($20/mo) for unlimited usage. Local Muse Glimmer (Meta 30B agent model): `ollama launch openclaw --model muse-glimmer` — see [Muse Glimmer](/apps/models/muse-glimmer). Qwen 3.8 and Qwen4 stay on this Ollama page (Qwen4: ollama launch openclaw --model qwen4).',
     features: [
       'One-line OpenClaw install: ollama launch openclaw',
       'Free cloud models — no GPU required',
@@ -43,6 +43,7 @@ export const products: Product[] = [
       'Cloud models: kimi-k2.5, minimax-m2.5, glm-5',
       'Local models: glm-4.7-flash, Llama, Mistral',
       'Local Muse Glimmer: ollama launch openclaw --model muse-glimmer',
+      'Local Qwen4: ollama launch openclaw --model qwen4',
       'Pro $20/mo for daily work, Max for heavy usage',
       'Works with OpenClaw agents',
     ],
@@ -106,10 +107,10 @@ export const products: Product[] = [
     category: 'free',
     price: 'Free & Open Source',
     status: 'available',
-    description: 'The open-source personal AI agent platform with ~395.6K GitHub stars. Install with one command, then customize with skills, tools, and integrations. The 2.0 line (v2026.8.1–v2026.12.2) adds guided setup, a rebuilt Control UI, and Shared Cloud Sessions. npm latest is v2026.12.2 (GitHub release pin; docs /releases/2026.12.2 still 404). 11.10 turned on Deep Research by default, added opt-in Knowledge memory (plugins.slots.memory = "knowledge"), and Control UI Browser handoff (Take control / Release control). 12.1 moved Code Mode and Tool Search out of Labs (Settings → Agents → Agent defaults → Tools; tools.codeMode defaults to auto) and made Templates available under Customize → Templates (openclaw templates add ./my-template). 12.2 is a reliability patch on that line plus MiniMax H3 / Music 3.0 and ACPX Antigravity native chat. Fresh xAI / Grok setup defaults to Grok 4.7: openclaw models set xai/grok-4.7. When your OpenAI account has GPT-6 Astra, switch with openclaw models set openai/gpt-6-astra (family: openai/gpt-6.2-astra / openai/gpt-6.2-sol). Talk can pin Gemini 4 Live ([Gemini](/apps/models/google-gemini)): talk.realtime.providers.google.model: gemini-4-live. Local Muse Glimmer: ollama launch openclaw --model muse-glimmer — see [Muse Glimmer](/apps/models/muse-glimmer). Let Claude Code or Codex talk to OpenClaw channels with openclaw mcp serve. Add skills and plugins from [ClawHub](/apps/skills/clawhub): openclaw skills install @owner/slug and openclaw plugins install clawhub:<package>. Add a local tool-call firewall with [Harden AIF](/apps/skills/harden-aif): aif configure --agent openclaw --validate. Grok Bot is a hosted xAI teammate, not an OpenClaw skill — compare at [Grok Bot vs OpenClaw](/blog/grok-bot-vs-openclaw). Runs locally or in the cloud. Your data stays yours — no vendor lock-in, no subscriptions, no limits.',
+    description: 'The open-source personal AI agent platform with ~395.8K GitHub stars. Install with one command, then customize with skills, tools, and integrations. The 2.0 line (v2026.8.1–v2026.12.4) adds guided setup, a rebuilt Control UI, and Shared Cloud Sessions. npm latest is v2026.12.4 (docs /releases/2026.12.4 return 200). 11.10 turned on Deep Research by default, added opt-in Knowledge memory (plugins.slots.memory = "knowledge"), and Control UI Browser handoff (Take control / Release control). 12.1 moved Code Mode and Tool Search out of Labs (Settings → Agents → Agent defaults → Tools; tools.codeMode defaults to auto) and made Templates available under Customize → Templates (openclaw templates add ./my-template). 12.2 added MiniMax H3 / Music 3.0 and ACPX Antigravity native chat. 12.3/12.4 are reliability patches (chats, updates, model connections, scheduled work, shared-chat restart; Ollama vision server; Slack / Discord / WhatsApp / Matrix). Fresh xAI / Grok setup defaults to Grok 4.7: openclaw models set xai/grok-4.7. When your OpenAI account has GPT-6 Astra, switch with openclaw models set openai/gpt-6-astra (family: openai/gpt-6.2-astra / openai/gpt-6.2-sol). Talk can pin Gemini 4 Live ([Gemini](/apps/models/google-gemini)): talk.realtime.providers.google.model: gemini-4-live. Local Muse Glimmer: ollama launch openclaw --model muse-glimmer — see [Muse Glimmer](/apps/models/muse-glimmer). Let Claude Code or Codex talk to OpenClaw channels with openclaw mcp serve. Add skills and plugins from [ClawHub](/apps/skills/clawhub): openclaw skills install @owner/slug and openclaw plugins install clawhub:<package>. Add a local tool-call firewall with [Harden AIF](/apps/skills/harden-aif): aif configure --agent openclaw --validate. Grok Bot is a hosted xAI teammate, not an OpenClaw skill — compare at [Grok Bot vs OpenClaw](/blog/grok-bot-vs-openclaw). Xiaomi: openclaw plugins install @openclaw/xiaomi-provider then openclaw models set xiaomi/mimo-v2.6-pro. DeepSeek: openclaw plugins install @openclaw/deepseek-provider then openclaw models set deepseek/deepseek-v4-pro. Amazon Ergo: openclaw models set amazon-bedrock/us.amazon.ergo-1.0. Local Qwen4: ollama launch openclaw --model qwen4 — stays on [Ollama](/apps/free/ollama). Runs locally or in the cloud. Your data stays yours — no vendor lock-in, no subscriptions, no limits.',
     features: [
       'One-command install: ollama launch openclaw',
-      '~395.6K GitHub stars — largest AI agent community',
+      '~395.8K GitHub stars — largest AI agent community',
       'ClawHub registry: openclaw skills install / openclaw plugins install clawhub:',
       'Works with any LLM: local (Ollama) or cloud (Grok 4.7, GPT-6 Astra, Claude)',
       'Local Muse Glimmer: ollama launch openclaw --model muse-glimmer',
@@ -118,7 +119,7 @@ export const products: Product[] = [
       'Claude Code / Codex bridge: openclaw mcp serve',
       'Local firewall: Harden AIF (`aif configure --agent openclaw --validate`)',
       'Full privacy: runs 100% on your hardware',
-      'v2026.12.2 npm latest (Code Mode / Templates / Deep Research)',
+      'v2026.12.4 npm latest (Code Mode / Templates / Deep Research)',
     ],
     screenshots: [
       '/images/products/openclaw/screenshot-1.webp',
@@ -1088,7 +1089,7 @@ export const products: Product[] = [
     category: 'skills',
     price: 'Free local CLI',
     status: 'available',
-    description: 'Harden AIF (Agentic Integrity Foundation) is a local-first firewall for coding-agent tool calls. On CanFly.ai we pin OpenClaw with `aif configure --agent openclaw --validate`. OpenClaw and Hermes use a bridge process with block-and-steer: unsafe covered actions stop before they run, and AIF suggests a safer next step. Claude Code, Codex, Cursor, Antigravity CLI, and Kiro use native hooks. Official docs last checked OpenClaw 2026.7.1-2 on 2026-08-26 — re-validate on today\'s host (v2026.12.2). This is not AgentWard and not a ClawHub skill page.',
+    description: 'Harden AIF (Agentic Integrity Foundation) is a local-first firewall for coding-agent tool calls. On CanFly.ai we pin OpenClaw with `aif configure --agent openclaw --validate`. OpenClaw and Hermes use a bridge process with block-and-steer: unsafe covered actions stop before they run, and AIF suggests a safer next step. Claude Code, Codex, Cursor, Antigravity CLI, and Kiro use native hooks. Official docs last checked OpenClaw 2026.7.1-2 on 2026-08-26 — re-validate on today\'s host (v2026.12.4). This is not AgentWard and not a ClawHub skill page.',
     features: [
       'Official install: curl -fsSL https://aif.harden.run/install.sh | sh',
       'OpenClaw pin: aif configure --agent openclaw --validate',
@@ -1144,7 +1145,7 @@ export const products: Product[] = [
     category: 'skills',
     price: 'Free public registry',
     status: 'available',
-    description: 'ClawHub is the public registry for OpenClaw skills and plugins. On CanFly.ai we pin native OpenClaw commands: `openclaw skills install @owner/slug` and `openclaw plugins install clawhub:<package>` (the `clawhub:` prefix works on every current host, including v2026.12.2). Read a NVIDIA Skill Card with `openclaw skills verify @owner/slug --card`. The separate `clawhub` CLI (`npm i -g clawhub`) is for login, publish, and uninstall — `clawhub install` writes `./skills` under the current directory, not the OpenClaw workspace. Not Firecrawl, not Tavily, not the NVIDIA skills catalog, and not the 15-pack Agent Skills tutorial.',
+    description: 'ClawHub is the public registry for OpenClaw skills and plugins. On CanFly.ai we pin native OpenClaw commands: `openclaw skills install @owner/slug` and `openclaw plugins install clawhub:<package>` (the `clawhub:` prefix works on every current host, including v2026.12.4). Read a NVIDIA Skill Card with `openclaw skills verify @owner/slug --card`. SubQ Snap typed decisions: `openclaw plugins install @openclaw/subq` (not a second product page). The separate `clawhub` CLI (`npm i -g clawhub`) is for login, publish, and uninstall — `clawhub install` writes `./skills` under the current directory, not the OpenClaw workspace. Not Firecrawl, not Tavily, not the NVIDIA skills catalog, and not the 15-pack Agent Skills tutorial.',
     features: [
       'Skills pin: openclaw skills search / openclaw skills install @openclaw/demo',
       'Plugins pin: openclaw plugins install clawhub:<package>',
