@@ -584,14 +584,14 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- GPT-6 Astra (2026-09-04) -->
+  <!-- GPT-6 Astra (family refresh 2026-12-15) -->
   <url>
     <loc>https://canfly.ai/apps/models/gpt-6-astra</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/models/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/models/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/models/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/apps/models/gpt-6-astra" />
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -600,7 +600,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/models/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/models/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/models/gpt-6-astra" />
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -609,7 +609,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/models/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/models/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/models/gpt-6-astra" />
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -619,7 +619,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/learn/gpt-6-astra" />
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -628,7 +628,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/gpt-6-astra" />
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -637,7 +637,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/gpt-6-astra" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/gpt-6-astra" />
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -700,14 +700,14 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Harden AIF (2026-09-22) -->
+  <!-- Harden AIF (host pin v2026.12.11, 2026-12-15) -->
   <url>
     <loc>https://canfly.ai/apps/skills/harden-aif</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/skills/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/skills/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/skills/harden-aif" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/apps/skills/harden-aif" />
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -716,7 +716,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/skills/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/skills/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/skills/harden-aif" />
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -725,7 +725,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/skills/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/skills/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/skills/harden-aif" />
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -735,7 +735,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/harden-aif" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/learn/harden-aif" />
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -744,7 +744,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/harden-aif" />
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -753,7 +753,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/harden-aif" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/harden-aif" />
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -816,14 +816,14 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- ClawHub (2026-11-17) -->
+  <!-- ClawHub (host pin v2026.12.11, 2026-12-15) -->
   <url>
     <loc>https://canfly.ai/apps/skills/clawhub</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/skills/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/skills/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/skills/clawhub" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/apps/skills/clawhub" />
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -832,7 +832,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/skills/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/skills/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/skills/clawhub" />
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,7 +841,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/skills/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/skills/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/skills/clawhub" />
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,7 +851,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/clawhub" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/learn/clawhub" />
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -860,7 +860,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/clawhub" />
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -869,7 +869,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/clawhub" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/clawhub" />
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1127,14 +1127,14 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Muse Glimmer (2026-11-24) -->
+  <!-- Muse Glimmer (Ember 1.1 fold-in 2026-12-15) -->
   <url>
     <loc>https://canfly.ai/apps/models/muse-glimmer</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/models/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/models/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/models/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/apps/models/muse-glimmer" />
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1143,7 +1143,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/models/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/models/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/models/muse-glimmer" />
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1152,7 +1152,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/models/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/models/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/models/muse-glimmer" />
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1162,7 +1162,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/learn/muse-glimmer" />
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1171,7 +1171,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/muse-glimmer" />
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1180,19 +1180,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/muse-glimmer" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/muse-glimmer" />
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- OpenClaw (refresh 2026-12-11, npm latest v2026.12.8) -->
+  <!-- OpenClaw (refresh 2026-12-15, npm latest v2026.12.11) -->
   <url>
     <loc>https://canfly.ai/apps/free/openclaw</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/free/openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/free/openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/free/openclaw" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/apps/free/openclaw" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1201,7 +1201,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/free/openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/free/openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/free/openclaw" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1210,7 +1210,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/apps/free/openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/apps/free/openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/apps/free/openclaw" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1220,7 +1220,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/ollama-openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/ollama-openclaw" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://canfly.ai/learn/ollama-openclaw" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1229,7 +1229,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/ollama-openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/ollama-openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/ollama-openclaw" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1238,7 +1238,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://canfly.ai/learn/ollama-openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://canfly.ai/zh-tw/learn/ollama-openclaw" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://canfly.ai/zh-cn/learn/ollama-openclaw" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
