@@ -780,10 +780,10 @@
       },
       "openclaw": {
         "tagline": "你的个人 AI 代理 — 你的 AI，你的规则",
-        "description": "拥有约 396.6K GitHub 星标的开源个人 AI 代理人平台。一行指令安装，自由搭配技能、工具和集成。2.0 线（v2026.8.1–v2026.12.17）加上引导式 setup、重建的 Control UI 与 Shared Cloud Sessions。npm latest 是 v2026.12.17（docs /releases/2026.12.17 已 200）。11.10 默认开 Deep Research、Knowledge 记忆改 opt-in（plugins.slots.memory = \"knowledge\"），Control UI 加 Browser handoff（Take control / Release control）。12.1 把 Code Mode 与 Tool Search 移出 Labs（Settings → Agents → Agent defaults → Tools；tools.codeMode 默认 auto），Templates 在 Customize → Templates（openclaw templates add ./my-template）。12.17 是现行 patch：聊天持续、消息送达、更新更稳、模型设置会留住（Ask in side chat）。12.16 Side chat 改成原对话旁的完整 saved session（`/side`／`/btw`），Talk／Twilio 可用 `gemini-transcribe-live-1`，catalog 加 Helium `google/gemini-helium`；12.15 iPhone Side Chat／Control UI 本地模型下载。12.14–12.11 仍在这条线。12.10 补上 GPT-6.3 Astra 的 ChatGPT 订阅修复与 `/think persistent`（直连 Responses／Codex Persistent，一轮最多 24h）。全新 xAI / Grok 设置默认 Grok 4.7：openclaw models set xai/grok-4.7。OpenAI 账号若已有 GPT-6 Astra，用 openclaw models set openai/gpt-6-astra 切过去（家族：openai/gpt-6.3-astra，先 `openclaw models list --provider openai`／`--refresh`；openai/gpt-6.2-astra／openai/gpt-6.2-sol）。Talk 可针 Gemini 4 Live（[Gemini](/apps/models/google-gemini)）：talk.realtime.providers.google.model: gemini-4-live（也可 `gemini-live-1`；可试 `talk.realtime.model: gpt-live-1.2`，静态文档默认仍 `gpt-live-1`／`gpt-live-1-codex`）。Helium：openclaw models set google/gemini-helium。本地 Muse Glimmer：ollama launch openclaw --model muse-glimmer — 见 [Muse Glimmer](/apps/models/muse-glimmer)。Muse Ember 1.1：openclaw plugins install @openclaw/meta-provider 再 openclaw models set meta/muse-ember-1.1（或 openrouter/meta/muse-ember-1.1）。本地 Qwen4：ollama launch openclaw --model qwen4 — 留在 [Ollama](/apps/free/ollama)。Xiaomi：openclaw plugins install @openclaw/xiaomi-provider 再 openclaw models set xiaomi/mimo-v2.6-pro。DeepSeek：openclaw plugins install @openclaw/deepseek-provider 再 openclaw models set deepseek/deepseek-v4-pro。Amazon Ergo：openclaw models set amazon-bedrock/us.amazon.ergo-1.0。让 Claude Code 或 Codex 用 openclaw mcp serve 接到 OpenClaw 频道。Claude 5.6：先 openclaw models list --provider anthropic／`--refresh` 再 openclaw models set anthropic/claude-opus-5-6／anthropic/claude-sonnet-5-6（12.17 静态文档与 opus／sonnet alias 仍是 5.5；thinking 必开）— 见 [Claude Code + Codex](/apps/skills/claude-code-codex)。技能与插件走 [ClawHub](/apps/skills/clawhub)：openclaw skills install @owner/slug 与 openclaw plugins install clawhub:<package>（SubQ Snap：openclaw plugins install @openclaw/subq；Kilo Gateway：openclaw plugins install @openclaw/kilocode-provider 再 openclaw models set kilocode/kilo-auto/balanced）。本地 tool-call 防火墙走 [Harden AIF](/apps/skills/harden-aif)：aif configure --agent openclaw --validate。Grok Bot 是 xAI 托管队友，不是 OpenClaw 技能 — 对照 [Grok Bot vs OpenClaw](/blog/grok-bot-vs-openclaw)。可本地或云端跑。数据留在你这边 — 没有厂商锁定、没有订阅、没有上限。",
+        "description": "拥有约 397.0K GitHub 星标的开源个人 AI 代理人平台。一行指令安装，自由搭配技能、工具和集成。2.0 线（v2026.8.1–v2026.12.22）加上引导式 setup、重建的 Control UI 与 Shared Cloud Sessions。npm latest 是 v2026.12.22（docs /releases/2026.12.22 已 200）。11.10 默认开 Deep Research、Knowledge 记忆改 opt-in（plugins.slots.memory = \"knowledge\"），Control UI 加 Browser handoff（Take control / Release control）。12.1 把 Code Mode 与 Tool Search 移出 Labs（Settings → Agents → Agent defaults → Tools；tools.codeMode 默认 auto），Templates 在 Customize → Templates（openclaw templates add ./my-template）。12.22 是现行可靠度 patch：长对话摘要保留首则与 fork 历史、Codex 缺 thread 可续、Gateway 重启后子 agent 复原、automations 开机不漏跑、Node 升级失败仍维持 Gateway、fal Seedance 2 尊重视频设置。12.21 self-repairing automations／侧栏嵌套聊天／SSH machines（远程指令不必在对方电脑装 OpenClaw）；12.20 中断聊天复原／Telegram 附件／记忆搜索；12.19 Talk 可把实时视频送给 `gpt-live-1.2`／catalog 加 `openai/gpt-6.2-cyber`／Stencil（`openclaw plugins install @openclaw/stencil-provider`）；12.18 Knowledge 可一次导入、访客 tool-call 核准、新 Anthropic setup 默认 Opus 5.6（`opus`／`sonnet` alias 改指 5.6）。12.17–12.11 仍在这条线。12.10 补上 GPT-6.3 Astra 的 ChatGPT 订阅修复与 `/think persistent`（直连 Responses／Codex Persistent，一轮最多 24h）。全新 xAI / Grok 设置默认 Grok 4.7：openclaw models set xai/grok-4.7。OpenAI 账号若已有 GPT-6 Astra，用 openclaw models set openai/gpt-6-astra 切过去（家族：openai/gpt-6.3-astra，先 `openclaw models list --provider openai`／`--refresh`；openai/gpt-6.2-astra／openai/gpt-6.2-sol）。Talk 可针 Gemini 4 Live（[Gemini](/apps/models/google-gemini)）：talk.realtime.providers.google.model: gemini-4-live（也可 `gemini-live-1`；12.19 Talk 可把实时视频送给 `gpt-live-1.2`，要 Platform key＋相容 client，Gateway relay 仍只带音频；静态文档默认仍 `gpt-live-1`／`gpt-live-1-codex`）。Helium：openclaw models set google/gemini-helium（现在是 Gemini app agent 默认，只对照）。本地 Muse Glimmer：ollama launch openclaw --model muse-glimmer — 见 [Muse Glimmer](/apps/models/muse-glimmer)。Muse Glimmer 1.5 云端：openclaw models set openrouter/meta/muse-glimmer-1.5（没有 `ollama launch` 1.5）。Muse Ember 1.1：openclaw plugins install @openclaw/meta-provider 再 openclaw models set meta/muse-ember-1.1（或 openrouter/meta/muse-ember-1.1）。Mistral 5：openclaw plugins install @openclaw/mistral-provider 再 openclaw models set mistral/mistral-5-flash／mistral/mistral-5-nano。本地 Qwen4：ollama launch openclaw --model qwen4 — 留在 [Ollama](/apps/free/ollama)。Xiaomi：openclaw plugins install @openclaw/xiaomi-provider 再 openclaw models set xiaomi/mimo-v2.6-pro。DeepSeek：openclaw plugins install @openclaw/deepseek-provider 再 openclaw models set deepseek/deepseek-v4-pro。Amazon Ergo：openclaw models set amazon-bedrock/us.amazon.ergo-1.0。让 Claude Code 或 Codex 用 openclaw mcp serve 接到 OpenClaw 频道。Claude 5.6：先 openclaw models list --provider anthropic／`--refresh` 再 openclaw models set anthropic/claude-opus-5-6／anthropic/claude-sonnet-5-6（12.18+ 新 Claude setup 默认 Opus 5.6；`opus`／`sonnet` alias 指向 5.6；thinking 必开）— 见 [Claude Code + Codex](/apps/skills/claude-code-codex)。技能与插件走 [ClawHub](/apps/skills/clawhub)：openclaw skills install @owner/slug 与 openclaw plugins install clawhub:<package>（SubQ Snap：openclaw plugins install @openclaw/subq；Kilo Gateway：openclaw plugins install @openclaw/kilocode-provider 再 openclaw models set kilocode/kilo-auto/balanced；agent-wechat：openclaw plugins install @agent-wechat/agent-wechat — 要另跑 `wx` daemon）。本地 tool-call 防火墙走 [Harden AIF](/apps/skills/harden-aif)：aif configure --agent openclaw --validate。Grok Bot 是 xAI 托管队友，不是 OpenClaw 技能 — 对照 [Grok Bot vs OpenClaw](/blog/grok-bot-vs-openclaw)。可本地或云端跑。数据留在你这边 — 没有厂商锁定、没有订阅、没有上限。",
         "features": [
           "一行命令安装：ollama launch openclaw",
-          "约 396.6K GitHub 星标 — 最大 AI 代理社区",
+          "约 397.0K GitHub 星标 — 最大 AI 代理社区",
           "ClawHub 注册库：openclaw skills install／openclaw plugins install clawhub:",
           "支持任何 LLM：本地 (Ollama) 或云端 (Grok 4.7, GPT-6 Astra, Claude)",
           "本地 Muse Glimmer：ollama launch openclaw --model muse-glimmer",
@@ -792,7 +792,7 @@
           "Claude Code／Codex 桥接：openclaw mcp serve",
           "本地防火墙：Harden AIF（`aif configure --agent openclaw --validate`）",
           "完全隐私：100% 在你的硬件上运行",
-          "v2026.12.17 npm latest（聊天／送达／更新／模型设置 patch；Ask in side chat；Code Mode／Templates／Deep Research）"
+          "v2026.12.22 npm latest（可靠度：长对话摘要／Codex thread／Gateway 子 agent／automations 开机／Seedance 2；Code Mode／Templates／Deep Research）"
         ],
         "ctaPrimary": "安装 OpenClaw",
         "ctaSecondary": "前往 openclaw.ai"
@@ -829,7 +829,7 @@
       },
       "google-gemini": {
         "tagline": "免费 AI 助手，2M token 上下文 — 深度集成 Google 生态",
-        "description": "Google 新一代 AI 助手，取代 Google Assistant。免费多模态 AI，能理解文字、图片和视频。内置 200 万 token 上下文窗口和 1 小时视频分析。深度集成 Gmail、Calendar、YouTube 和 Drive。升级 Pro（$19.99/月）可使用 Gems、NotebookLM Plus 和 Veo 视频生成。Gemini API 可通过 OpenRouter 搭配 OpenClaw 使用。OpenClaw Talk 针 Gemini 4 Live：talk.realtime.providers.google.model: gemini-4-live（文字模型仍用 openclaw models set google/gemini-4-carbon／google/gemini-4-neon／google/gemini-4-hydrogen）。Argon 账号 2026-12-15 迁到 Carbon。Live、Carbon、Neon、Hydrogen 都写在这页。 Gemini Transcribe 1（2026-12-10）：API `gemini-transcribe-1`／`gemini-transcribe-live-1` — OpenClaw 音频默认仍是 `gemini-3-flash-preview`；对照见 [Whisper](/apps/skills/whisper)。Nano Banana 3：API `gemini-nano-banana-3`；OpenClaw 图像默认仍是 `google/gemini-nano-banana-2.1`。Gemini Decision 2：`agents.defaults.decisionModel: google/gemini-decision-2`。Lyria 4 是音乐模型 — 一句即可，不要另开。Gemini Helium（2026-12-18）：`openclaw models set google/gemini-helium`（`google/gemini-4-helium` 会选到它；OpenRouter `google/gemini-helium`，$1.50/$7.50）。Talk 也可 `talk.realtime.providers.google.model: gemini-live-1`。不要另开 Helium／Live 1 页。",
+        "description": "Google 新一代 AI 助手，取代 Google Assistant。免费多模态 AI，能理解文字、图片和视频。内置 200 万 token 上下文窗口和 1 小时视频分析。深度集成 Gmail、Calendar、YouTube 和 Drive。升级 Pro（$19.99/月）可使用 Gems、NotebookLM Plus 和 Veo 视频生成。Gemini API 可通过 OpenRouter 搭配 OpenClaw 使用。OpenClaw Talk 针 Gemini 4 Live：talk.realtime.providers.google.model: gemini-4-live（文字模型仍用 openclaw models set google/gemini-4-carbon／google/gemini-4-neon／google/gemini-4-hydrogen）。Argon 账号 2026-12-15 迁到 Carbon。Live、Carbon、Neon、Hydrogen 都写在这页。 Gemini Transcribe 1（2026-12-10）：API `gemini-transcribe-1`／`gemini-transcribe-live-1` — OpenClaw 音频默认仍是 `gemini-3-flash-preview`；对照见 [Whisper](/apps/skills/whisper)。Nano Banana 3：API `gemini-nano-banana-3`；OpenClaw 图像默认仍是 `google/gemini-nano-banana-2.1`。Gemini Decision 2：`agents.defaults.decisionModel: google/gemini-decision-2`。Lyria 4 是音乐模型 — 一句即可，不要另开。Gemini Helium（2026-12-18）：`openclaw models set google/gemini-helium`（`google/gemini-4-helium` 会选到它；OpenRouter `google/gemini-helium`，$1.50/$7.50）。Talk 也可 `talk.realtime.providers.google.model: gemini-live-1`。不要另开 Helium／Live 1 页。12/22 Helium 现在是 Gemini app agent 默认（只对照；OpenClaw 仍 `openclaw models set google/gemini-helium`）。",
         "features": [
           "免费多模态 AI：文字、图片和视频分析",
           "200 万 token 上下文窗口 — 同级最长",
@@ -859,7 +859,7 @@
       },
       "gpt-6-astra": {
         "tagline": "给长跑 OpenClaw 代理用的 OpenAI 前线模型",
-        "description": "OpenAI 的 GPT-6 Astra 于 2026-09-03 上线。官方模型 ID 是 `gpt-6-astra`：105 万 token 上下文、最多 12.8 万 output token，支持文字与图片输入。代理工具调用走 Responses API。在 CanFly.ai 我们用 `openclaw models set openai/gpt-6-astra` 接到 OpenClaw。访问先从 Trusted Access 开始，Plus、Pro、Business、Enterprise 与 API 陆续开放。这不是本地模型、不是 Grok Bot，也不该跟 Claude Code／Codex 写成同一页。OpenRouter 已有 `openai/gpt-6-astra` 与 `openai/gpt-6-astra-pro` — 不要另开 Pro 页。家族：GPT-6.3 Astra（`gpt-6.3-astra`，$8/$0.40/$40；有 Fast、没有 Ultrafast；OpenRouter `openai/gpt-6.3-astra`）。OpenClaw：先 `openclaw models list --provider openai`／`--refresh` 再 `openclaw models set openai/gpt-6.3-astra`。Persistent：v2026.12.10+ 的 `/think persistent`（一轮最多 24h）。不要另开 6.3 页。",
+        "description": "OpenAI 的 GPT-6 Astra 于 2026-09-03 上线。官方模型 ID 是 `gpt-6-astra`：105 万 token 上下文、最多 12.8 万 output token，支持文字与图片输入。代理工具调用走 Responses API。在 CanFly.ai 我们用 `openclaw models set openai/gpt-6-astra` 接到 OpenClaw。访问先从 Trusted Access 开始，Plus、Pro、Business、Enterprise 与 API 陆续开放。这不是本地模型、不是 Grok Bot，也不该跟 Claude Code／Codex 写成同一页。OpenRouter 已有 `openai/gpt-6-astra` 与 `openai/gpt-6-astra-pro` — 不要另开 Pro 页。家族：GPT-6.3 Astra（`gpt-6.3-astra`，$8/$0.40/$40；有 Fast、没有 Ultrafast；OpenRouter `openai/gpt-6.3-astra`）。OpenClaw：先 `openclaw models list --provider openai`／`--refresh` 再 `openclaw models set openai/gpt-6.3-astra`。Persistent：v2026.12.10+ 的 `/think persistent`（一轮最多 24h）。不要另开 6.3 页。 12/28 定价页出现 `gpt-6.3-astra-law`（取代 `gpt-6.2-astra-law`）；OpenRouter `openai/gpt-6.3-astra-law` 404。没有 `openclaw plugins install`／新的 `openclaw models set`。写一句即可，不要另开 Law 页（不要写法律教学）。",
         "features": [
           "官方 ID gpt-6-astra — 105 万上下文、最多 12.8 万 output",
           "文字 + 图片输入；代理工具调用走 Responses API",
@@ -874,7 +874,7 @@
       },
       "harden-aif": {
         "tagline": "给 OpenClaw 与编程 Agent 用的本地 tool-call 防火墙",
-        "description": "Harden AIF（Agentic Integrity Foundation）是本地优先的编程 Agent tool-call 防火墙。在 CanFly.ai 我们用 `aif configure --agent openclaw --validate` 把它接到 OpenClaw。OpenClaw 与 Hermes 走桥接进程（bridge）加上 block-and-steer：被覆盖的不安全动作会先停住，再建议更安全的下一步。Claude Code、Codex、Cursor、Antigravity CLI 与 Kiro 走原生 hooks。官方文档在 2026-08-26 核过的 OpenClaw 基线是 2026.7.1-2；今天的主机若是 v2026.12.17，请再跑一次 validate。这不是 AgentWard，也不是 ClawHub 技能页。",
+        "description": "Harden AIF（Agentic Integrity Foundation）是本地优先的编程 Agent tool-call 防火墙。在 CanFly.ai 我们用 `aif configure --agent openclaw --validate` 把它接到 OpenClaw。OpenClaw 与 Hermes 走桥接进程（bridge）加上 block-and-steer：被覆盖的不安全动作会先停住，再建议更安全的下一步。Claude Code、Codex、Cursor、Antigravity CLI 与 Kiro 走原生 hooks。官方文档在 2026-08-26 核过的 OpenClaw 基线是 2026.7.1-2；今天的主机若是 v2026.12.22，请再跑一次 validate。这不是 AgentWard，也不是 ClawHub 技能页。",
         "features": [
           "官方安装：curl -fsSL https://aif.harden.run/install.sh | sh",
           "OpenClaw 接法：aif configure --agent openclaw --validate",
@@ -934,14 +934,14 @@
       },
       "claude-code-codex": {
         "tagline": "用 MCP 把编码 Agent 接到 OpenClaw 频道",
-        "description": "CanFly.ai 用同一页讲两个编码 Agent 怎么跟 OpenClaw 对话。官方接法：`openclaw mcp serve` — Claude Code 维持默认 Claude channel mode；Codex 用 `--claude-channel-mode off`。Codex 家族一句：先 `openclaw models list --provider openai`／`--refresh` 再 `openclaw models set openai/gpt-6.3-astra`。只要接一个 Gateway 会话，用 `openclaw attach` 启动 Claude Code，授权在退出时收回。较重的 Claude 工作：先 `openclaw models list --provider anthropic`，再 `openclaw models set anthropic/claude-fable-5-2`（OpenClaw v2026.11.3 静态文档仍写 Fable 5.1；实时清单会抓到 5.2）。OpenRouter 有 `anthropic/claude-fable-5.2`。全新 Claude 设置默认仍是 Opus 5.5（v2026.12.17 静态文档的 `opus`／`sonnet` alias 仍是 5.5）。现役家族：先 `openclaw models list --provider anthropic`／`--refresh` 再 `openclaw models set anthropic/claude-opus-5-6`／`anthropic/claude-sonnet-5-6`（OpenRouter `anthropic/claude-opus-5.6`／`anthropic/claude-sonnet-5.6`；$4/$20 与 $2/$10；thinking 必开）。Opus 5.6 Fast $8/$40 现在 Google Cloud，Claude Platform 即将。不要另开 5.6 页。Claude Duet 已于 2026-12-10 出 waitlist（Pro／Max／Ultra／Team，150+ 国；EEA／UK／CH 还没有；Team 12/17 默认开）— 没有 `openclaw plugins install`，只对照一句。不是 AgentKit、不是 Mythos，也不另开 Cursor 产品页。",
+        "description": "CanFly.ai 用同一页讲两个编码 Agent 怎么跟 OpenClaw 对话。官方接法：`openclaw mcp serve` — Claude Code 维持默认 Claude channel mode；Codex 用 `--claude-channel-mode off`。Codex 家族一句：先 `openclaw models list --provider openai`／`--refresh` 再 `openclaw models set openai/gpt-6.3-astra`。只要接一个 Gateway 会话，用 `openclaw attach` 启动 Claude Code，授权在退出时收回。较重的 Claude 工作：先 `openclaw models list --provider anthropic`，再 `openclaw models set anthropic/claude-fable-5-2`（OpenClaw v2026.11.3 静态文档仍写 Fable 5.1；实时清单会抓到 5.2）。OpenRouter 有 `anthropic/claude-fable-5.2`。v2026.12.18+ 新 Claude setup 默认 Opus 5.6（`opus`／`sonnet` alias 指向 5.6；thinking 必开）。现役家族：先 `openclaw models list --provider anthropic`／`--refresh` 再 `openclaw models set anthropic/claude-opus-5-6`／`anthropic/claude-sonnet-5-6`（OpenRouter `anthropic/claude-opus-5.6`／`anthropic/claude-sonnet-5.6`；$4/$20 与 $2/$10；thinking 必开）。Opus 5.6 Fast $8/$40 现在 Google Cloud，Claude Platform 即将。不要另开 5.6 页。Claude Duet 已于 2026-12-10 出 waitlist（Pro／Max／Ultra／Team，150+ 国；EEA／UK／CH 还没有；Team 12/17 默认开）— 没有 `openclaw plugins install`，只对照一句。不是 AgentKit、不是 Mythos，也不另开 Cursor 产品页。",
         "features": [
           "官方接法：openclaw mcp serve",
           "Claude Code：默认 --claude-channel-mode auto（等同 on）",
           "Codex：openclaw mcp serve --claude-channel-mode off",
           "单会话：openclaw attach（临时授权给 Claude Code）",
           "Fable 5.2：先 models list --provider anthropic，再 openclaw models set anthropic/claude-fable-5-2",
-          "Opus 5.6／Sonnet 5.6 先 models list --refresh；5.5 alias 仍是全新设置默认",
+          "models list --refresh 后切 Opus 5.6／Sonnet 5.6；12.18+ alias 与全新设置默认 5.6",
           "不是 AgentKit、不是 Duet、不是 Mythos、不另开 Cursor 页"
         ],
         "ctaPrimary": "打开教程",
@@ -949,7 +949,7 @@
       },
       "clawhub": {
         "tagline": "OpenClaw 官方技能与插件注册库",
-        "description": "ClawHub 是 OpenClaw 技能与插件的公开注册库。CanFly.ai 锁定原生命令：`openclaw skills install @owner/slug` 与 `openclaw plugins install clawhub:<package>`（`clawhub:` 前缀在现行主机都可用，含 v2026.12.17）。用 `openclaw skills verify @owner/slug --card` 读 NVIDIA Skill Card。独立的 `clawhub` CLI（`npm i -g clawhub`）负责登录、发布与卸载 — `clawhub install` 写入当前目录的 `./skills`，不是 OpenClaw 工作区。不是 Firecrawl、不是 Tavily、不是 NVIDIA 技能目录，也不是那 15 个 Agent Skills 教程。 一句即可、不要另开：Xiaomi `openclaw plugins install @openclaw/xiaomi-provider` 再 `openclaw models set xiaomi/mimo-v2.6-pro`；DeepSeek `openclaw plugins install @openclaw/deepseek-provider` 再 `openclaw models set deepseek/deepseek-v4-pro`；SubQ Snap `openclaw plugins install @openclaw/subq`；Kilo Gateway `openclaw plugins install @openclaw/kilocode-provider` 再 `openclaw models set kilocode/kilo-auto/balanced`（要 KILOCODE_API_KEY；Kilo Desktop 是对手 app）。Radius：`openclaw plugins install @openclaw/radius-provider` 再 `openclaw models auth login --provider radius --method oauth --set-default`。Upsy：`openclaw plugins install @upstash/openclaw-upsy`。NVIDIA TAO：`openclaw plugins install @nvidia/nvidia-tao-toolkit`。Obsidian：`openclaw plugins install @obsidian/obsidian`。Moonshot：`openclaw plugins install @openclaw/moonshot-provider` 再 `openclaw models set moonshot/kimi-k3`。Kimi Coding：`openclaw plugins install @openclaw/kimi-provider` 再 `openclaw models set kimi/kimi-for-coding`。TinyFish：`openclaw plugins install @tiny-fish/openclaw-plugin`（`tinyfish-free`／`TINYFISH_API_KEY`）。CoreWeave Inference：`openclaw plugins install clawhub:@coreweave/serverless-inference`。Forge：`openclaw plugins install clawhub:@coreweave/forge-agent-lens-for-openclaw`。Notion：`openclaw plugins install @openclaw/notion`。Composio：`openclaw plugins install clawhub:@composio/composio`。",
+        "description": "ClawHub 是 OpenClaw 技能与插件的公开注册库。CanFly.ai 锁定原生命令：`openclaw skills install @owner/slug` 与 `openclaw plugins install clawhub:<package>`（`clawhub:` 前缀在现行主机都可用，含 v2026.12.22）。用 `openclaw skills verify @owner/slug --card` 读 NVIDIA Skill Card。独立的 `clawhub` CLI（`npm i -g clawhub`）负责登录、发布与卸载 — `clawhub install` 写入当前目录的 `./skills`，不是 OpenClaw 工作区。不是 Firecrawl、不是 Tavily、不是 NVIDIA 技能目录，也不是那 15 个 Agent Skills 教程。 一句即可、不要另开：Xiaomi `openclaw plugins install @openclaw/xiaomi-provider` 再 `openclaw models set xiaomi/mimo-v2.6-pro`；DeepSeek `openclaw plugins install @openclaw/deepseek-provider` 再 `openclaw models set deepseek/deepseek-v4-pro`；SubQ Snap `openclaw plugins install @openclaw/subq`；Kilo Gateway `openclaw plugins install @openclaw/kilocode-provider` 再 `openclaw models set kilocode/kilo-auto/balanced`（要 KILOCODE_API_KEY；Kilo Desktop 是对手 app）。Radius：`openclaw plugins install @openclaw/radius-provider` 再 `openclaw models auth login --provider radius --method oauth --set-default`。Upsy：`openclaw plugins install @upstash/openclaw-upsy`。NVIDIA TAO：`openclaw plugins install @nvidia/nvidia-tao-toolkit`。Obsidian：`openclaw plugins install @obsidian/obsidian`。Moonshot：`openclaw plugins install @openclaw/moonshot-provider` 再 `openclaw models set moonshot/kimi-k3`。Kimi Coding：`openclaw plugins install @openclaw/kimi-provider` 再 `openclaw models set kimi/kimi-for-coding`。TinyFish：`openclaw plugins install @tiny-fish/openclaw-plugin`（`tinyfish-free`／`TINYFISH_API_KEY`）。CoreWeave Inference：`openclaw plugins install clawhub:@coreweave/serverless-inference`。Forge：`openclaw plugins install clawhub:@coreweave/forge-agent-lens-for-openclaw`。Notion：`openclaw plugins install @openclaw/notion`。Composio：`openclaw plugins install clawhub:@composio/composio`。 Mistral 5：`openclaw plugins install @openclaw/mistral-provider` 再 `openclaw models set mistral/mistral-5-flash`／`mistral/mistral-5-nano`。Stencil：`openclaw plugins install @openclaw/stencil-provider` 再 `openclaw onboard --auth-choice stencil`。agent-wechat：`openclaw plugins install @agent-wechat/agent-wechat`（要另跑 `wx` daemon）。Kimi K3.2 Flash：`openclaw models set kimi/k3.2-flash`。Muse Glimmer 1.5：`openclaw models set openrouter/meta/muse-glimmer-1.5`。",
         "features": [
           "技能接法：openclaw skills search / openclaw skills install @openclaw/demo",
           "插件接法：openclaw plugins install clawhub:<package>",
@@ -964,7 +964,7 @@
       },
       "muse-glimmer": {
         "tagline": "Meta 30B 开源 Agent 模型 — 单卡本地跑 OpenClaw",
-        "description": "Muse Glimmer 是 Meta Superintelligence Labs 第一颗开源 Agent 模型（2026-08-10）。Dense 30B、Apache 2.0、文本＋图片、Ollama 约 18GB、128K 上下文。CanFly.ai 官方接法：`ollama launch openclaw --model muse-glimmer`（Apple Silicon MLX：`muse-glimmer:30b-mlx`）。需要 Ollama 0.32.7+。这不是 Ollama 产品页 — Qwen 3.8 留在那边。Muse Wonder、Muse Ember 1.1（`muse-ember-1.1`；`openclaw models set meta/muse-ember-1.1` 或 `openrouter/meta/muse-ember-1.1`；免费窗已于 2026-12-15 结束，之后 $0.07/$0.35）、Spark Open 只在这张卡留一行。Wonder Full 只在 Muse Code。",
+        "description": "Muse Glimmer 是 Meta Superintelligence Labs 第一颗开源 Agent 模型（2026-08-10）。Dense 30B、Apache 2.0、文本＋图片、Ollama 约 18GB、128K 上下文。CanFly.ai 官方接法：`ollama launch openclaw --model muse-glimmer`（Apple Silicon MLX：`muse-glimmer:30b-mlx`）。需要 Ollama 0.32.7+。这不是 Ollama 产品页 — Qwen 3.8 留在那边。Muse Wonder、Muse Ember 1.1（`muse-ember-1.1`；`openclaw models set meta/muse-ember-1.1` 或 `openrouter/meta/muse-ember-1.1`；免费窗已于 2026-12-15 结束，之后 $0.07/$0.35）、Spark Open 只在这张卡留一行。Wonder Full 只在 Muse Code。 Muse Glimmer 1.5 只走云端：`openclaw models set openrouter/meta/muse-glimmer-1.5`（$0.30/$1.20，1M；没有 `ollama launch openclaw --model muse-glimmer-1.5`）。",
         "features": [
           "官方接法：ollama launch openclaw --model muse-glimmer",
           "Apple Silicon MLX：muse-glimmer:30b-mlx（DFlash + 图片输入）",
@@ -3762,7 +3762,7 @@
           "title": "一键启动 OpenClaw",
           "titleEn": "One-Click Launch OpenClaw",
           "estimatedTime": "1 分钟",
-          "content": "这就是神奇的命令！Ollama 会自动下载、安装、配置并启动 OpenClaw。完全不需要手动设置。\n\nCanFly.ai 锁定 npm latest **v2026.12.17**（docs `/releases/2026.12.17` 已 200）。第一次安装：`ollama launch openclaw`。已经装过：`npm install -g openclaw@latest` 再 `openclaw doctor --fix`（或重跑 `ollama launch openclaw`）。11.10 默认开 Deep Research；Knowledge 记忆要 opt-in（`plugins.slots.memory = \"knowledge\"`）；Browser handoff 在 Control UI 的 Take control／Release control。12.1 Code Mode 在 Settings → Agents → Agent defaults → Tools（`tools.codeMode` 默认 auto）。Templates：Customize → Templates 或 `openclaw templates add ./my-template`。12.17 是这条线的现行 patch（12.16：Side chat session／Helium／`gemini-transcribe-live-1`；12.10：GPT-6.3 Astra／`/think persistent`）。",
+          "content": "这就是神奇的命令！Ollama 会自动下载、安装、配置并启动 OpenClaw。完全不需要手动设置。\n\nCanFly.ai 锁定 npm latest **v2026.12.22**（docs `/releases/2026.12.22` 已 200）。第一次安装：`ollama launch openclaw`。已经装过：`npm install -g openclaw@latest` 再 `openclaw doctor --fix`（或重跑 `ollama launch openclaw`）。11.10 默认开 Deep Research；Knowledge 记忆要 opt-in（`plugins.slots.memory = \"knowledge\"`）；Browser handoff 在 Control UI 的 Take control／Release control。12.1 Code Mode 在 Settings → Agents → Agent defaults → Tools（`tools.codeMode` 默认 auto）。Templates：Customize → Templates 或 `openclaw templates add ./my-template`。12.22 是这条线的现行可靠度 patch（12.21：self-repairing automations／SSH machines；12.19：Talk 实时视频给 `gpt-live-1.2`／Stencil；12.18：Opus 5.6 alias；12.10：GPT-6.3 Astra／`/think persistent`）。",
           "commands": [
             "# 神奇的一行命令 — 自动安装并启动 OpenClaw",
             "ollama launch openclaw",
@@ -3861,7 +3861,7 @@
           "title": "下一步",
           "titleEn": "What's Next",
           "estimatedTime": "探索时间！",
-          "content": "你已经零成本跑起一个完整的 AI agent！以下是升级的方式：\n\n在 v2026.12.17，Deep Research 已默认开启。Code Mode 在 Settings → Agents → Agent defaults → Tools。Templates 在 Customize → Templates。GPT-6.3 Astra 长跑用 `/think persistent`（24h）。技能与插件走 ClawHub（`/learn/clawhub`）。本地防火墙：Harden AIF（`/learn/harden-aif`）。Talk 针 Gemini 4 Live：`talk.realtime.providers.google.model: gemini-4-live`（也可 `gemini-live-1`）。Helium：`openclaw models set google/gemini-helium`。Claude 5.6 在 `/learn/claude-code-codex`。本地 Qwen4：`ollama launch openclaw --model qwen4`（留在 `/learn/ollama`）。Xiaomi／DeepSeek／SubQ／Kilo／Radius／Upsy／TAO／Obsidian／Moonshot／Kimi 一句留在 `/learn/clawhub`。\n\n### 🖥️ 尝试本地模型\n在 `ollama launch` 菜单中，按 `→` 可以切换模型。选择 `qwen3:8b`（需要 16GB+ 内存）体验完全离线的 AI。本地模型的优势：完全隐私、不需要网络、永远免费。",
+          "content": "你已经零成本跑起一个完整的 AI agent！以下是升级的方式：\n\n在 v2026.12.22，Deep Research 已默认开启。Code Mode 在 Settings → Agents → Agent defaults → Tools。Templates 在 Customize → Templates。GPT-6.3 Astra 长跑用 `/think persistent`（24h）。12.19 Talk 可把实时视频送给 `gpt-live-1.2`。技能与插件走 ClawHub（`/learn/clawhub`）—Mistral 5、Stencil、agent-wechat、Kimi `k3.2-flash`、Muse Glimmer 1.5 一句都在那。本地防火墙：Harden AIF（`/learn/harden-aif`）。Talk 针 Gemini 4 Live：`talk.realtime.providers.google.model: gemini-4-live`（也可 `gemini-live-1`）。Helium：`openclaw models set google/gemini-helium`。Claude 5.6 在 `/learn/claude-code-codex`。本地 Qwen4：`ollama launch openclaw --model qwen4`（留在 `/learn/ollama`）。Xiaomi／DeepSeek／SubQ／Kilo／Radius／Upsy／TAO／Obsidian／Moonshot／Kimi 一句留在 `/learn/clawhub`。\n\n### 🖥️ 尝试本地模型\n在 `ollama launch` 菜单中，按 `→` 可以切换模型。选择 `qwen3:8b`（需要 16GB+ 内存）体验完全离线的 AI。本地模型的优势：完全隐私、不需要网络、永远免费。",
           "tips": [
             "免费云端额度很适合入门",
             "云端模型不需要 GPU",
@@ -3976,16 +3976,16 @@
           "a": "这是常见问题！三步骤修复：1. 停止旧模型：`ollama stop <旧模型名称>`（例如 `ollama stop glm-5:cloud`）2. 重启 OpenClaw gateway：关闭 OpenClaw（Ctrl+C 两次），然后用 `ollama launch openclaw` 重新启动 3. 如果还是卡住，关闭所有终端窗口重新开始。根本原因：OpenClaw 的 gateway 会缓存模型，而 Ollama 会将旧模型保留在内存中。两者都需要清除。"
         },
         {
-          "q": "怎么升到 OpenClaw v2026.12.17？",
-          "a": "CanFly.ai 锁定 npm latest v2026.12.17（docs /releases/2026.12.17 已 200）。新机器：`ollama launch openclaw`。已安装：`npm install -g openclaw@latest` 再 `openclaw doctor --fix`，或重跑 `ollama launch openclaw`。"
+          "q": "怎么升到 OpenClaw v2026.12.22？",
+          "a": "CanFly.ai 锁定 npm latest v2026.12.22（docs /releases/2026.12.22 已 200）。新机器：`ollama launch openclaw`。已安装：`npm install -g openclaw@latest` 再 `openclaw doctor --fix`，或重跑 `ollama launch openclaw`。"
         },
         {
           "q": "Deep Research、Knowledge、Browser handoff 是什么？",
           "a": "这三项在 11.10 上线，继续写在这页。Deep Research 默认开（portable engine；Google managed 可选）。Knowledge 记忆要 opt-in：设 plugins.slots.memory = \"knowledge\"。Browser handoff 是 Control UI 的 Take control／Release control。"
         },
         {
-          "q": "v2026.12.17 的 Code Mode 和 Templates 在哪？",
-          "a": "12.1 把 Code Mode 与 Tool Search 移出 Labs：Settings → Agents → Agent defaults → Tools。tools.codeMode 默认 auto。Templates 在 Customize → Templates（`openclaw templates add ./my-template`）。12.17 是这条线的现行 patch（12.16：Side chat session／Helium／`gemini-transcribe-live-1`；12.10：GPT-6.3 Astra／`/think persistent`）。"
+          "q": "v2026.12.22 的 Code Mode 和 Templates 在哪？",
+          "a": "12.1 把 Code Mode 与 Tool Search 移出 Labs：Settings → Agents → Agent defaults → Tools。tools.codeMode 默认 auto。Templates 在 Customize → Templates（`openclaw templates add ./my-template`）。12.22 是这条线的现行可靠度 patch（12.21：self-repairing automations／SSH machines；12.19：Talk 实时视频／Stencil；12.18：Opus 5.6 alias；12.10：GPT-6.3 Astra／`/think persistent`）。"
         },
         {
           "q": "OpenClaw Talk 怎么针 Gemini 4 Live？",
@@ -7724,7 +7724,7 @@
           "title": "核对需求并安装",
           "titleEn": "Check requirements and install",
           "estimatedTime": "2 分钟",
-          "content": "公开 CLI 快速开始支持 macOS 或 Linux。完整本地决策模型写的是 Apple Silicon macOS：统一内存最少 16 GB，建议 24 GB，较重的本地工作建议 32 GB。第一次安装大约要 10 GB 空磁盘；更新与回滚大约要 15 GB。Q4_K_M 权重是 5.17 GiB。\n\n官方文档最近一次核对 Agent 基线是 2026-08-26。当时 OpenClaw 写的是 2026.7.1-2。今天的主机可能是 v2026.12.17 — 先安装，再 validate。安装结束后请开新的 shell，让 `aif` 进 PATH。",
+          "content": "公开 CLI 快速开始支持 macOS 或 Linux。完整本地决策模型写的是 Apple Silicon macOS：统一内存最少 16 GB，建议 24 GB，较重的本地工作建议 32 GB。第一次安装大约要 10 GB 空磁盘；更新与回滚大约要 15 GB。Q4_K_M 权重是 5.17 GiB。\n\n官方文档最近一次核对 Agent 基线是 2026-08-26。当时 OpenClaw 写的是 2026.7.1-2。今天的主机可能是 v2026.12.22 — 先安装，再 validate。安装结束后请开新的 shell，让 `aif` 进 PATH。",
           "commands": [
             "curl -fsSL https://aif.harden.run/install.sh | sh",
             "",
@@ -7760,7 +7760,7 @@
           "title": "接上 OpenClaw 并验证",
           "titleEn": "Pin OpenClaw and validate",
           "estimatedTime": "2 分钟",
-          "content": "还没有 OpenClaw？先走 CanFly.ai 教程再回来。若 AIF 已检测到 Agent，`aif configure` 就够。要指定 OpenClaw 并验证本地防护服务，用官方选择器。\n\n通过代表 OpenClaw 集成已配置、本地服务可连。它不保证之后每个 OpenClaw 版本都过。官方基线是 2026.7.1-2（2026-08-26 核过）。在 v2026.12.17 上请再跑一次 validate。",
+          "content": "还没有 OpenClaw？先走 CanFly.ai 教程再回来。若 AIF 已检测到 Agent，`aif configure` 就够。要指定 OpenClaw 并验证本地防护服务，用官方选择器。\n\n通过代表 OpenClaw 集成已配置、本地服务可连。它不保证之后每个 OpenClaw 版本都过。官方基线是 2026.7.1-2（2026-08-26 核过）。在 v2026.12.22 上请再跑一次 validate。",
           "commands": [
             "# 官方 OpenClaw 选择器（docs.harden.run/integrations/configure）",
             "aif configure --agent openclaw --validate",
@@ -7779,7 +7779,7 @@
           "tips": [
             "OpenClaw 覆盖范围是桥接 + block-and-steer，不是原生 hooks。",
             "Claude Code / Codex / Cursor 选择器存在，但 CanFly.ai 这页只接 OpenClaw。",
-            "若 v2026.12.17 验证失败，当成需要重核 — 不要发明变通标志。"
+            "若 v2026.12.22 验证失败，当成需要重核 — 不要发明变通标志。"
           ],
           "troubleshooting": {
             "title": "OpenClaw",
@@ -7789,7 +7789,7 @@
                 "a": "先装 OpenClaw：/learn/ollama-openclaw 或 `ollama launch openclaw`。再跑 `aif configure --agent openclaw --validate`。"
               },
               {
-                "q": "在 OpenClaw v2026.12.17 上 validate 失败",
+                "q": "在 OpenClaw v2026.12.22 上 validate 失败",
                 "a": "官方文档最近一次核过的是 2026.7.1-2（2026-08-26）。先跑 aif status 与 aif doctor。AIF 或 OpenClaw 升级后、上生产流程前请再核一次。"
               }
             ]
@@ -7896,7 +7896,7 @@
       ],
       "faq": [
         {
-          "q": "Harden AIF 支持 OpenClaw v2026.12.17 吗？",
+          "q": "Harden AIF 支持 OpenClaw v2026.12.22 吗？",
           "a": "官方文档最近一次核过的 OpenClaw 是 2026.7.1-2（2026-08-26），并写升级后要再核。请在今天的主机跑 `aif configure --agent openclaw --validate`。不要把旧基线当成保证。"
         },
         {
@@ -9092,7 +9092,7 @@
           "title": "接上 Codex 并选模型",
           "titleEn": "Wire Codex and pick models",
           "estimatedTime": "2 分钟",
-          "content": "在本页把 Codex 当一般 MCP 客户端。关掉 Claude channel mode，只留标准工具（`conversations_list`、`messages_read`、`events_poll`／`events_wait`、`messages_send`、核准）。让 Codex 指向同一个 stdio 命令。\n\n另一个方向 — OpenClaw 去托管 Codex — 是内置 Codex plugin 开启时的 `/codex`。只有你明确要 OpenClaw 托管 harness 时才用 ACP（`openclaw acp`）。不要另开 Cursor 页：OpenAI 原定 2026-11-12 收束，随后暂时延长 Cursor 供应，正式截止日期尚未确认。OpenClaw 上的 Codex 与 `openclaw mcp serve` 不依赖 Cursor 的模型目录。\n\nOpenClaw 上的 Claude 模型（先 `openclaw models list --provider anthropic` 或 `--refresh`）：最难的编码用 Fable 5.2；现役家族 Opus 5.6／Sonnet 5.6（`openclaw models set anthropic/claude-opus-5-6`／`anthropic/claude-sonnet-5-6`；thinking 必开；$4/$20 与 $2/$10）。全新设置默认与 `opus`／`sonnet` alias 在 v2026.12.17 静态文档仍是 Opus 5.5／Sonnet 5.5。较便宜用 Haiku 5.5。OpenAI 大脑：`openclaw models set openai/gpt-6-astra`。",
+          "content": "在本页把 Codex 当一般 MCP 客户端。关掉 Claude channel mode，只留标准工具（`conversations_list`、`messages_read`、`events_poll`／`events_wait`、`messages_send`、核准）。让 Codex 指向同一个 stdio 命令。\n\n另一个方向 — OpenClaw 去托管 Codex — 是内置 Codex plugin 开启时的 `/codex`。只有你明确要 OpenClaw 托管 harness 时才用 ACP（`openclaw acp`）。不要另开 Cursor 页：OpenAI 原定 2026-11-12 收束，随后暂时延长 Cursor 供应，正式截止日期尚未确认。OpenClaw 上的 Codex 与 `openclaw mcp serve` 不依赖 Cursor 的模型目录。\n\nOpenClaw 上的 Claude 模型（先 `openclaw models list --provider anthropic` 或 `--refresh`）：最难的编码用 Fable 5.2；现役家族 Opus 5.6／Sonnet 5.6（`openclaw models set anthropic/claude-opus-5-6`／`anthropic/claude-sonnet-5-6`；thinking 必开；$4/$20 与 $2/$10）。v2026.12.18+ 全新设置默认与 `opus`／`sonnet` alias 指向 Opus 5.6／Sonnet 5.6。较便宜用 Haiku 5.5。OpenAI 大脑：`openclaw models set openai/gpt-6-astra`。",
           "commands": [
             "openclaw mcp serve --claude-channel-mode off",
             "",
@@ -9100,12 +9100,12 @@
             "openclaw models list --provider anthropic",
             "openclaw models set anthropic/claude-fable-5-2",
             "",
-            "# 现役 Claude 家族（12.17 静态文档／alias 仍是 5.5；thinking 必开）",
+            "# 现役 Claude 家族（12.18+ alias 与全新设置默认 5.6；thinking 必开）",
             "openclaw models list --provider anthropic --refresh",
             "openclaw models set anthropic/claude-opus-5-6",
             "openclaw models set anthropic/claude-sonnet-5-6",
             "",
-            "# 全新设置的每日 Claude 默认（alias 仍是 5.5）",
+            "# 若仍要 Claude 5.5 家族（Haiku 5.5 较便宜）",
             "openclaw models set anthropic/claude-opus-5-5",
             "",
             "openclaw models set anthropic/claude-sonnet-5-5",
@@ -9284,7 +9284,7 @@
           ],
           "expectedResult": "你知道 ClawHub 是 OpenClaw 注册库 — 先用原生 openclaw skills / plugins，发布才用 clawhub CLI。",
           "tips": [
-            "本回合主机：OpenClaw v2026.12.17（npm latest）。技能与插件命令在现行 latest 可用。",
+            "本轮 host：OpenClaw v2026.12.22（npm latest）。skills／plugins 命令在现行 latest 可用。",
             "Control UI 也能浏览官方与 ClawHub 来源。那不是第二个产品页。",
             "不要发明 ollama launch clawhub。"
           ],
@@ -9386,7 +9386,7 @@
             "title": "插件",
             "items": [
               {
-                "q": "v2026.12.17 还要 clawhub: 吗？",
+                "q": "v2026.12.22 还需要 clawhub: 前缀吗？",
                 "a": "现行版本默认包名走 ClawHub。明确的 clawhub: 前缀仍可用，也是 CanFly.ai 的锁定写法，避免旧主机误走 npm。"
               },
               {
