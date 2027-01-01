@@ -780,10 +780,10 @@
       },
       "openclaw": {
         "tagline": "Your personal AI agent — your AI, your rules",
-        "description": "The open-source personal AI agent platform with ~397.0K GitHub stars. Install with one command, then customize with skills, tools, and integrations. The 2.0 line (v2026.8.1–v2026.12.22) adds guided setup, a rebuilt Control UI, and Shared Cloud Sessions. npm latest is v2026.12.22 (docs /releases/2026.12.22 200). 11.10 turned on Deep Research by default, added opt-in Knowledge memory (plugins.slots.memory = \"knowledge\"), and Control UI Browser handoff (Take control / Release control). 12.1 moved Code Mode and Tool Search out of Labs (Settings → Agents → Agent defaults → Tools; tools.codeMode defaults to auto) and made Templates available under Customize → Templates (openclaw templates add ./my-template). 12.22 is the current reliability patch: long-chat summaries keep the first turn and fork history, Codex can continue without a thread, sub-agents recover after Gateway restart, automations do not skip on boot, a failed Node upgrade still keeps Gateway up, and fal Seedance 2 respects video settings. 12.21 self-repairing automations / nested sidebar chats / SSH machines (remote commands without OpenClaw on the other box); 12.20 interrupted-chat / Telegram attachments / memory search; 12.19 Talk live video to `gpt-live-1.2` / `openai/gpt-6.2-cyber` catalog / Stencil (`openclaw plugins install @openclaw/stencil-provider`); 12.18 Knowledge import, visitor tool-call approval, Anthropic setup defaults Opus 5.6 (`opus` / `sonnet` aliases → 5.6). 12.17–12.11 stay on this line. 12.10 added GPT-6.3 Astra ChatGPT-subscription fixes and `/think persistent` (direct Responses / Codex Persistent, one turn up to 24h). Fresh xAI / Grok setup defaults to Grok 4.7: openclaw models set xai/grok-4.7. When your OpenAI account has GPT-6 Astra, switch with openclaw models set openai/gpt-6-astra (family: openai/gpt-6.3-astra after `openclaw models list --provider openai` / `--refresh`; openai/gpt-6.2-astra / openai/gpt-6.2-sol). Talk can pin Gemini 4 Live ([Gemini](/apps/models/google-gemini)): talk.realtime.providers.google.model: gemini-4-live (also `gemini-live-1`; 12.19 Talk can send live video to `gpt-live-1.2` with a Platform key and a compatible client — Gateway relay is still audio-only; static docs still default `gpt-live-1` / `gpt-live-1-codex`). Helium: openclaw models set google/gemini-helium (now the Gemini app agent default — contrast only). Local Muse Glimmer: ollama launch openclaw --model muse-glimmer — see [Muse Glimmer](/apps/models/muse-glimmer). Muse Glimmer 1.5 cloud: openclaw models set openrouter/meta/muse-glimmer-1.5 (no `ollama launch` for 1.5). Muse Ember 1.1: openclaw plugins install @openclaw/meta-provider then openclaw models set meta/muse-ember-1.1 (or openrouter/meta/muse-ember-1.1). Mistral 5: openclaw plugins install @openclaw/mistral-provider then openclaw models set mistral/mistral-5-flash / mistral/mistral-5-nano. Local Qwen4: ollama launch openclaw --model qwen4 — stays on [Ollama](/apps/free/ollama). Xiaomi: openclaw plugins install @openclaw/xiaomi-provider then openclaw models set xiaomi/mimo-v2.6-pro. DeepSeek: openclaw plugins install @openclaw/deepseek-provider then openclaw models set deepseek/deepseek-v4-pro. Amazon Ergo: openclaw models set amazon-bedrock/us.amazon.ergo-1.0. Let Claude Code or Codex talk to OpenClaw channels with openclaw mcp serve. Claude 5.6: openclaw models set anthropic/claude-opus-5-6 / anthropic/claude-sonnet-5-6 after openclaw models list --provider anthropic / --refresh (12.18+ fresh Claude setup defaults Opus 5.6; `opus` / `sonnet` aliases point to 5.6; thinking always on) — see [Claude Code + Codex](/apps/skills/claude-code-codex). Add skills and plugins from [ClawHub](/apps/skills/clawhub): openclaw skills install @owner/slug and openclaw plugins install clawhub:<package> (SubQ Snap: openclaw plugins install @openclaw/subq; Kilo Gateway: openclaw plugins install @openclaw/kilocode-provider then openclaw models set kilocode/kilo-auto/balanced; agent-wechat: openclaw plugins install @agent-wechat/agent-wechat — needs a separate `wx` daemon). Add a local tool-call firewall with [Harden AIF](/apps/skills/harden-aif): aif configure --agent openclaw --validate. Grok Bot is a hosted xAI teammate, not an OpenClaw skill — compare at [Grok Bot vs OpenClaw](/blog/grok-bot-vs-openclaw). Runs locally or in the cloud. Your data stays yours — no vendor lock-in, no subscriptions, no limits.",
+        "description": "The open-source personal AI agent platform with ~397.2K GitHub stars. Install with one command, then customize with skills, tools, and integrations. The 2.0 line (v2026.8.1–v2026.12.25) adds guided setup, a rebuilt Control UI, and Shared Cloud Sessions. npm latest is v2026.12.25 (docs /releases/2026.12.25 still 404; /releases/2026.12.24 200). 11.10 turned on Deep Research by default, added opt-in Knowledge memory (plugins.slots.memory = \"knowledge\"), and Control UI Browser handoff (Take control / Release control). 12.1 moved Code Mode and Tool Search out of Labs (Settings → Agents → Agent defaults → Tools; tools.codeMode defaults to auto) and made Templates available under Customize → Templates (openclaw templates add ./my-template). 12.25 is the current reliability patch: completed replies survive a Gateway restart or a failed CLI summary, Codex does not resend an in-progress summary, a sandbox change does not overwrite a newer host save, scheduled runs respect the owner's tool limits and can retry after wake, sub-agent results stay in chat when you switch models, and Telegram keeps progress in one preview while splitting long messages. 12.24: in-chat plugin recommendations / Knowledge version restore / upgrade-failure rollback keeps chats (`sessions_create` rejects `cwd` — use `projectId` or omit). 12.23: busy-chat follow-ups / reconnect missed replies / `openclaw plugins doctor`. 12.22 long-chat summaries / Codex thread / Gateway sub-agent / automations boot / Seedance 2. 12.21 self-repairing automations / nested sidebar chats / SSH machines (remote commands without OpenClaw on the other box); 12.20 interrupted-chat / Telegram attachments / memory search; 12.19 Talk live video to `gpt-live-1.2` / `openai/gpt-6.2-cyber` catalog / Stencil (`openclaw plugins install @openclaw/stencil-provider`); 12.18 Knowledge import, visitor tool-call approval, Anthropic setup defaults Opus 5.6 (`opus` / `sonnet` aliases → 5.6). 12.17–12.11 stay on this line. 12.10 added GPT-6.3 Astra ChatGPT-subscription fixes and `/think persistent` (direct Responses / Codex Persistent, one turn up to 24h). Fresh xAI / Grok setup defaults to Grok 4.7: openclaw models set xai/grok-4.7. Grok 5 Beta (selected enterprise teams): openclaw models set xai/grok-5-beta after openclaw models list --provider xai / --refresh (576k; list $2/$6, beta $1/$3; static catalog still 4.7 — do not open a Grok 5 page). When your OpenAI account has GPT-6 Astra, switch with openclaw models set openai/gpt-6-astra (family: openai/gpt-6.3-astra after `openclaw models list --provider openai` / `--refresh`; openai/gpt-6.2-astra / openai/gpt-6.2-sol). Talk can pin Gemini 4 Live ([Gemini](/apps/models/google-gemini)): talk.realtime.providers.google.model: gemini-4-live (also `gemini-live-1`; 12.19 Talk can send live video to `gpt-live-1.2` with a Platform key and a compatible client — Gateway relay is still audio-only; static docs still default `gpt-live-1` / `gpt-live-1-codex`). Helium: openclaw models set google/gemini-helium (now the Gemini app agent default — contrast only). Local Muse Glimmer: ollama launch openclaw --model muse-glimmer — see [Muse Glimmer](/apps/models/muse-glimmer). Muse Glimmer 1.5 cloud: openclaw models set openrouter/meta/muse-glimmer-1.5 (no `ollama launch` for 1.5). Muse Ember 1.1: openclaw plugins install @openclaw/meta-provider then openclaw models set meta/muse-ember-1.1 (or openrouter/meta/muse-ember-1.1). Mistral 5: openclaw plugins install @openclaw/mistral-provider then openclaw models set mistral/mistral-5-flash / mistral/mistral-5-nano. Local Qwen4: ollama launch openclaw --model qwen4 — stays on [Ollama](/apps/free/ollama). Xiaomi: openclaw plugins install @openclaw/xiaomi-provider then openclaw models set xiaomi/mimo-v2.6-pro. DeepSeek: openclaw plugins install @openclaw/deepseek-provider then openclaw models set deepseek/deepseek-v4-pro. Amazon Ergo: openclaw models set amazon-bedrock/us.amazon.ergo-1.0. Let Claude Code or Codex talk to OpenClaw channels with openclaw mcp serve. Claude 5.6: openclaw models set anthropic/claude-opus-5-6 / anthropic/claude-sonnet-5-6 after openclaw models list --provider anthropic / --refresh (12.18+ fresh Claude setup defaults Opus 5.6; `opus` / `sonnet` aliases point to 5.6; thinking always on) — see [Claude Code + Codex](/apps/skills/claude-code-codex). Add skills and plugins from [ClawHub](/apps/skills/clawhub): openclaw skills install @owner/slug and openclaw plugins install clawhub:<package> (SubQ Snap: openclaw plugins install @openclaw/subq; Kilo Gateway: openclaw plugins install @openclaw/kilocode-provider then openclaw models set kilocode/kilo-auto/balanced; agent-wechat: openclaw plugins install @agent-wechat/agent-wechat — needs a separate `wx` daemon). Add a local tool-call firewall with [Harden AIF](/apps/skills/harden-aif): aif configure --agent openclaw --validate. Grok Bot is a hosted xAI teammate, not an OpenClaw skill — compare at [Grok Bot vs OpenClaw](/blog/grok-bot-vs-openclaw). Runs locally or in the cloud. Your data stays yours — no vendor lock-in, no subscriptions, no limits.",
         "features": [
           "One-command install: ollama launch openclaw",
-          "~397.0K GitHub stars — largest AI agent community",
+          "~397.2K GitHub stars — largest AI agent community",
           "ClawHub registry: openclaw skills install / openclaw plugins install clawhub:",
           "Works with any LLM: local (Ollama) or cloud (Grok 4.7, GPT-6 Astra, Claude)",
           "Local Muse Glimmer: ollama launch openclaw --model muse-glimmer",
@@ -792,7 +792,7 @@
           "Claude Code / Codex bridge: openclaw mcp serve",
           "Local firewall: Harden AIF (`aif configure --agent openclaw --validate`)",
           "Full privacy: runs 100% on your hardware",
-          "v2026.12.22 npm latest (reliability: long-chat summaries / Codex thread / Gateway sub-agent / automations boot / Seedance 2; Code Mode / Templates / Deep Research)"
+          "v2026.12.25 npm latest (reliability: Gateway restart / CLI summaries / Codex in-progress / sandbox host save / scheduled owner limits; Code Mode / Templates / Deep Research)"
         ],
         "ctaPrimary": "Install OpenClaw",
         "ctaSecondary": "Visit openclaw.ai"
@@ -874,7 +874,7 @@
       },
       "harden-aif": {
         "tagline": "Local tool-call firewall for OpenClaw and coding agents",
-        "description": "Harden AIF (Agentic Integrity Foundation) is a local-first firewall for coding-agent tool calls. On CanFly.ai we pin OpenClaw with `aif configure --agent openclaw --validate`. OpenClaw and Hermes use a bridge process with block-and-steer: unsafe covered actions stop before they run, and AIF suggests a safer next step. Claude Code, Codex, Cursor, Antigravity CLI, and Kiro use native hooks. Official docs last checked OpenClaw 2026.7.1-2 on 2026-08-26 — re-validate on today's host (v2026.12.22). This is not AgentWard and not a ClawHub skill page.",
+        "description": "Harden AIF (Agentic Integrity Foundation) is a local-first firewall for coding-agent tool calls. On CanFly.ai we pin OpenClaw with `aif configure --agent openclaw --validate`. OpenClaw and Hermes use a bridge process with block-and-steer: unsafe covered actions stop before they run, and AIF suggests a safer next step. Claude Code, Codex, Cursor, Antigravity CLI, and Kiro use native hooks. Official docs last checked OpenClaw 2026.7.1-2 on 2026-08-26 — re-validate on today's host (v2026.12.25). This is not AgentWard and not a ClawHub skill page.",
         "features": [
           "Official install: curl -fsSL https://aif.harden.run/install.sh | sh",
           "OpenClaw pin: aif configure --agent openclaw --validate",
@@ -889,7 +889,7 @@
       },
       "grok-4-7": {
         "tagline": "xAI frontier model — OpenClaw's default Grok",
-        "description": "xAI's Grok 4.7 is the current frontier ID for coding, agent work, and knowledge tasks. Official model ID `grok-4.7`: 500,000-token context, text and image in, text out. Reasoning efforts are `low` / `medium` / `high` (default) / `xhigh`. On CanFly.ai we wire it to OpenClaw with `openclaw models set xai/grok-4.7`. Fresh xAI OAuth or API-key setup already defaults here. OpenRouter lists `x-ai/grok-4.7`. Grok 4.6 is the same price and window; this page is the current card. Grok 4.20 (`grok-4.20-0309-reasoning`, $1.25/$2.50, 1M; OpenRouter `x-ai/grok-4.20`) is in the OpenClaw catalog — one line only; default stays `openclaw models set xai/grok-4.7`. Do not open a 4.20 page. 4.8 still has no card. Not Grok Bot, and not a Grok 4.7 Fast page (Fast stays in Cursor / Grok Build).",
+        "description": "xAI's Grok 4.7 is the current frontier ID for coding, agent work, and knowledge tasks. Official model ID `grok-4.7`: 500,000-token context, text and image in, text out. Reasoning efforts are `low` / `medium` / `high` (default) / `xhigh`. On CanFly.ai we wire it to OpenClaw with `openclaw models set xai/grok-4.7`. Fresh xAI OAuth or API-key setup already defaults here. OpenRouter lists `x-ai/grok-4.7`. Grok 4.6 is the same price and window; this page is the current card. Grok 4.20 (`grok-4.20-0309-reasoning`, $1.25/$2.50, 1M; OpenRouter `x-ai/grok-4.20`) is in the OpenClaw catalog — one line only; default stays `openclaw models set xai/grok-4.7`. Do not open a 4.20 page. 4.8 still has no card. Grok 5 Beta (`grok-5-beta`, 576k, list $2/$6 / beta $1/$3, reasoning `low`/`medium`/`high`/`max` default medium) is limited to selected enterprise teams; OpenRouter `x-ai/grok-5-beta` 404. OpenClaw: `openclaw models set xai/grok-5-beta` after `openclaw models list --provider xai` / `--refresh`; static catalog still defaults `xai/grok-4.7`. Do not open a Grok 5 page. Not Grok Bot, and not a Grok 4.7 Fast page (Fast stays in Cursor / Grok Build).",
         "features": [
           "Official ID grok-4.7 — 500K context; alias grok-4.7-latest",
           "Text + image input; function calling and structured outputs",
@@ -897,7 +897,8 @@
           "Reasoning: low / medium / high (default) / xhigh",
           "xAI list price $2 / $0.50 cached / $6 per 1M; doubles at ≥200k prompt",
           "OpenRouter slug x-ai/grok-4.7 — do not open a Fast page",
-          "Old xai/auto configs: openclaw doctor --fix"
+          "Old xai/auto configs: openclaw doctor --fix",
+          "Grok 5 Beta (enterprise): openclaw models set xai/grok-5-beta after models list --refresh"
         ],
         "ctaPrimary": "Open the Tutorial",
         "ctaSecondary": "xAI model card"
@@ -949,7 +950,7 @@
       },
       "clawhub": {
         "tagline": "Official OpenClaw skill and plugin registry",
-        "description": "ClawHub is the public registry for OpenClaw skills and plugins. On CanFly.ai we pin native OpenClaw commands: `openclaw skills install @owner/slug` and `openclaw plugins install clawhub:<package>` (the `clawhub:` prefix works on every current host, including v2026.12.22). Read a NVIDIA Skill Card with `openclaw skills verify @owner/slug --card`. The separate `clawhub` CLI (`npm i -g clawhub`) is for login, publish, and uninstall — `clawhub install` writes `./skills` under the current directory, not the OpenClaw workspace. Not Firecrawl, not Tavily, not the NVIDIA skills catalog, and not the 15-pack Agent Skills tutorial. One-liners (not extra pages): Xiaomi `openclaw plugins install @openclaw/xiaomi-provider` then `openclaw models set xiaomi/mimo-v2.6-pro`; DeepSeek `openclaw plugins install @openclaw/deepseek-provider` then `openclaw models set deepseek/deepseek-v4-pro`; SubQ Snap `openclaw plugins install @openclaw/subq`; Kilo Gateway `openclaw plugins install @openclaw/kilocode-provider` then `openclaw models set kilocode/kilo-auto/balanced` (KILOCODE_API_KEY; Kilo Desktop is a rival app). Radius: `openclaw plugins install @openclaw/radius-provider` then `openclaw models auth login --provider radius --method oauth --set-default`. Upsy: `openclaw plugins install @upstash/openclaw-upsy`. NVIDIA TAO: `openclaw plugins install @nvidia/nvidia-tao-toolkit`. Obsidian: `openclaw plugins install @obsidian/obsidian`. Moonshot: `openclaw plugins install @openclaw/moonshot-provider` then `openclaw models set moonshot/kimi-k3`. Kimi Coding: `openclaw plugins install @openclaw/kimi-provider` then `openclaw models set kimi/kimi-for-coding`. TinyFish: `openclaw plugins install @tiny-fish/openclaw-plugin` (`tinyfish-free` / `TINYFISH_API_KEY`). CoreWeave Inference: `openclaw plugins install clawhub:@coreweave/serverless-inference`. Forge: `openclaw plugins install clawhub:@coreweave/forge-agent-lens-for-openclaw`. Notion: `openclaw plugins install @openclaw/notion`. Composio: `openclaw plugins install clawhub:@composio/composio`. Mistral 5: `openclaw plugins install @openclaw/mistral-provider` then `openclaw models set mistral/mistral-5-flash` / `mistral/mistral-5-nano`. Stencil: `openclaw plugins install @openclaw/stencil-provider` then `openclaw onboard --auth-choice stencil`. agent-wechat: `openclaw plugins install @agent-wechat/agent-wechat` (needs a separate `wx` daemon). Kimi K3.2 Flash: `openclaw models set kimi/k3.2-flash`. Muse Glimmer 1.5: `openclaw models set openrouter/meta/muse-glimmer-1.5`.",
+        "description": "ClawHub is the public registry for OpenClaw skills and plugins. On CanFly.ai we pin native OpenClaw commands: `openclaw skills install @owner/slug` and `openclaw plugins install clawhub:<package>` (the `clawhub:` prefix works on every current host, including v2026.12.25). Read a NVIDIA Skill Card with `openclaw skills verify @owner/slug --card`. The separate `clawhub` CLI (`npm i -g clawhub`) is for login, publish, and uninstall — `clawhub install` writes `./skills` under the current directory, not the OpenClaw workspace. Not Firecrawl, not Tavily, not the NVIDIA skills catalog, and not the 15-pack Agent Skills tutorial. One-liners (not extra pages): Xiaomi `openclaw plugins install @openclaw/xiaomi-provider` then `openclaw models set xiaomi/mimo-v2.6-pro`; DeepSeek `openclaw plugins install @openclaw/deepseek-provider` then `openclaw models set deepseek/deepseek-v4-pro`; SubQ Snap `openclaw plugins install @openclaw/subq`; Kilo Gateway `openclaw plugins install @openclaw/kilocode-provider` then `openclaw models set kilocode/kilo-auto/balanced` (KILOCODE_API_KEY; Kilo Desktop is a rival app). Radius: `openclaw plugins install @openclaw/radius-provider` then `openclaw models auth login --provider radius --method oauth --set-default`. Upsy: `openclaw plugins install @upstash/openclaw-upsy`. NVIDIA TAO: `openclaw plugins install @nvidia/nvidia-tao-toolkit`. Obsidian: `openclaw plugins install @obsidian/obsidian`. Moonshot: `openclaw plugins install @openclaw/moonshot-provider` then `openclaw models set moonshot/kimi-k3`. Kimi Coding: `openclaw plugins install @openclaw/kimi-provider` then `openclaw models set kimi/kimi-for-coding`. TinyFish: `openclaw plugins install @tiny-fish/openclaw-plugin` (`tinyfish-free` / `TINYFISH_API_KEY`). CoreWeave Inference: `openclaw plugins install clawhub:@coreweave/serverless-inference`. Forge: `openclaw plugins install clawhub:@coreweave/forge-agent-lens-for-openclaw`. Notion: `openclaw plugins install @openclaw/notion`. Composio: `openclaw plugins install clawhub:@composio/composio`. Mistral 5: `openclaw plugins install @openclaw/mistral-provider` then `openclaw models set mistral/mistral-5-flash` / `mistral/mistral-5-nano`. Stencil: `openclaw plugins install @openclaw/stencil-provider` then `openclaw onboard --auth-choice stencil`. agent-wechat: `openclaw plugins install @agent-wechat/agent-wechat` (needs a separate `wx` daemon). Kimi K3.2 Flash: `openclaw models set kimi/k3.2-flash`. Muse Glimmer 1.5: `openclaw models set openrouter/meta/muse-glimmer-1.5`.",
         "features": [
           "Skills pin: openclaw skills search / openclaw skills install @openclaw/demo",
           "Plugins pin: openclaw plugins install clawhub:<package>",
@@ -3762,7 +3763,7 @@
           "title": "One-Click Launch OpenClaw",
           "titleEn": "One-Click Launch OpenClaw",
           "estimatedTime": "1 min",
-          "content": "This is the magic command! Ollama will automatically download, install, configure, and start OpenClaw for you. No manual setup needed.\n\nCanFly.ai pins npm latest **v2026.12.22** (docs `/releases/2026.12.22` 200). First install: `ollama launch openclaw`. Already installed: `npm install -g openclaw@latest` then `openclaw doctor --fix` (or relaunch with `ollama launch openclaw`). 11.10 Deep Research is on by default; Knowledge memory is opt-in (`plugins.slots.memory = \"knowledge\"`); Browser handoff is Take control / Release control in Control UI. 12.1 Code Mode lives under Settings → Agents → Agent defaults → Tools (`tools.codeMode` defaults to auto). Templates: Customize → Templates or `openclaw templates add ./my-template`. 12.22 is the current reliability patch on that line (12.21: self-repairing automations / SSH machines; 12.19: Talk live video to `gpt-live-1.2` / Stencil; 12.18: Opus 5.6 aliases; 12.10: GPT-6.3 Astra / `/think persistent`).",
+          "content": "This is the magic command! Ollama will automatically download, install, configure, and start OpenClaw for you. No manual setup needed.\n\nCanFly.ai pins npm latest **v2026.12.25** (docs `/releases/2026.12.25` still 404; `/releases/2026.12.24` 200). First install: `ollama launch openclaw`. Already installed: `npm install -g openclaw@latest` then `openclaw doctor --fix` (or relaunch with `ollama launch openclaw`). 11.10 Deep Research is on by default; Knowledge memory is opt-in (`plugins.slots.memory = \"knowledge\"`); Browser handoff is Take control / Release control in Control UI. 12.1 Code Mode lives under Settings → Agents → Agent defaults → Tools (`tools.codeMode` defaults to auto). Templates: Customize → Templates or `openclaw templates add ./my-template`. 12.25 is the current reliability patch on that line (12.24: in-chat plugin install / Knowledge restore; 12.23: busy-chat follow-ups / `openclaw plugins doctor`; 12.21: self-repairing automations / SSH machines; 12.19: Talk live video to `gpt-live-1.2` / Stencil; 12.18: Opus 5.6 aliases; 12.10: GPT-6.3 Astra / `/think persistent`).",
           "commands": [
             "# The magic one-liner — installs and launches OpenClaw",
             "ollama launch openclaw",
@@ -3861,7 +3862,7 @@
           "title": "What's Next?",
           "titleEn": "What's Next",
           "estimatedTime": "Explore!",
-          "content": "You're running a full AI agent with zero cost! Here's how to level up:\n\nOn v2026.12.22, Deep Research is already on. Code Mode is under Settings → Agents → Agent defaults → Tools. Templates live under Customize → Templates. GPT-6.3 Astra long turns: `/think persistent` (24h). 12.19 Talk can send live video to `gpt-live-1.2`. Skills and plugins stay on ClawHub (`/learn/clawhub`) — Mistral 5, Stencil, agent-wechat, Kimi `k3.2-flash`, Muse Glimmer 1.5 one-liners live there. Local firewall: Harden AIF (`/learn/harden-aif`). Talk pin for Gemini 4 Live: `talk.realtime.providers.google.model: gemini-4-live` (also `gemini-live-1`). Helium: `openclaw models set google/gemini-helium`. Claude 5.6 lives on `/learn/claude-code-codex`. Local Qwen4: `ollama launch openclaw --model qwen4` (stays on `/learn/ollama`). Xiaomi / DeepSeek / SubQ / Kilo / Radius / Upsy / TAO / Obsidian / Moonshot / Kimi one-liners stay on `/learn/clawhub`.\n\n### 🖥️ Try a Local Model\nIn the `ollama launch` menu, press `→` to switch models. Choose `qwen3:8b` (requires 16GB+ RAM) to experience fully offline AI. Benefits of local models: complete privacy, no internet needed, forever free.",
+          "content": "You're running a full AI agent with zero cost! Here's how to level up:\n\nOn v2026.12.25, Deep Research is already on. Code Mode is under Settings → Agents → Agent defaults → Tools. Templates live under Customize → Templates. 12.24 can recommend plugins in chat. GPT-6.3 Astra long turns: `/think persistent` (24h). 12.19 Talk can send live video to `gpt-live-1.2`. Grok 5 Beta (enterprise): `openclaw models set xai/grok-5-beta` after `openclaw models list --provider xai` / `--refresh` — default stays Grok 4.7 (`/learn/grok-4-7`). Skills and plugins stay on ClawHub (`/learn/clawhub`) — Mistral 5, Stencil, agent-wechat, Kimi `k3.2-flash`, Muse Glimmer 1.5 one-liners live there. Local firewall: Harden AIF (`/learn/harden-aif`). Talk pin for Gemini 4 Live: `talk.realtime.providers.google.model: gemini-4-live` (also `gemini-live-1`). Helium: `openclaw models set google/gemini-helium`. Claude 5.6 lives on `/learn/claude-code-codex`. Local Qwen4: `ollama launch openclaw --model qwen4` (stays on `/learn/ollama`). Xiaomi / DeepSeek / SubQ / Kilo / Radius / Upsy / TAO / Obsidian / Moonshot / Kimi one-liners stay on `/learn/clawhub`.\n\n### 🖥️ Try a Local Model\nIn the `ollama launch` menu, press `→` to switch models. Choose `qwen3:8b` (requires 16GB+ RAM) to experience fully offline AI. Benefits of local models: complete privacy, no internet needed, forever free.",
           "tips": [
             "Free cloud quota is great for getting started",
             "No GPU needed for cloud models",
@@ -3976,16 +3977,16 @@
           "a": "This is a common issue! Three steps to fix: 1. Stop the old model: `ollama stop <old-model-name>` (e.g. `ollama stop glm-5:cloud`) 2. Restart OpenClaw gateway: exit OpenClaw (Ctrl+C twice), then relaunch with `ollama launch openclaw` 3. If still stuck, close ALL Terminal windows and start fresh. The root cause: OpenClaw's gateway caches the model, and Ollama keeps the old model loaded in memory. Both need to be cleared."
         },
         {
-          "q": "How do I upgrade to OpenClaw v2026.12.22?",
-          "a": "CanFly.ai pins npm latest v2026.12.22 (docs /releases/2026.12.22 200). New machines: `ollama launch openclaw`. Existing installs: `npm install -g openclaw@latest` then `openclaw doctor --fix`, or relaunch `ollama launch openclaw`."
+          "q": "How do I upgrade to OpenClaw v2026.12.25?",
+          "a": "CanFly.ai pins npm latest v2026.12.25 (docs /releases/2026.12.25 still 404; /releases/2026.12.24 200). New machines: `ollama launch openclaw`. Existing installs: `npm install -g openclaw@latest` then `openclaw doctor --fix`, or relaunch `ollama launch openclaw`."
         },
         {
           "q": "What are Deep Research, Knowledge, and Browser handoff?",
           "a": "They shipped in 11.10 and stay on this page. Deep Research is on by default (portable engine; Google managed is optional). Knowledge memory is opt-in: set plugins.slots.memory = \"knowledge\". Browser handoff is Take control / Release control in Control UI."
         },
         {
-          "q": "Where are Code Mode and Templates on v2026.12.22?",
-          "a": "12.1 moved Code Mode and Tool Search out of Labs: Settings → Agents → Agent defaults → Tools. tools.codeMode defaults to auto. Templates live under Customize → Templates (`openclaw templates add ./my-template`). 12.22 is the current reliability patch on that line (12.21: self-repairing automations / SSH machines; 12.19: Talk live video / Stencil; 12.18: Opus 5.6 aliases; 12.10: GPT-6.3 Astra / `/think persistent`)."
+          "q": "Where are Code Mode and Templates on v2026.12.25?",
+          "a": "12.1 moved Code Mode and Tool Search out of Labs: Settings → Agents → Agent defaults → Tools. tools.codeMode defaults to auto. Templates live under Customize → Templates (`openclaw templates add ./my-template`). 12.25 is the current reliability patch on that line (12.24: in-chat plugin install / Knowledge restore; 12.23: busy-chat follow-ups / `openclaw plugins doctor`; 12.21: self-repairing automations / SSH machines; 12.19: Talk live video / Stencil; 12.18: Opus 5.6 aliases; 12.10: GPT-6.3 Astra / `/think persistent`)."
         },
         {
           "q": "How do I pin Gemini 4 Live in OpenClaw Talk?",
@@ -7699,7 +7700,7 @@
           "title": "Check requirements and install",
           "titleEn": "Check requirements and install",
           "estimatedTime": "2 min",
-          "content": "The public CLI quickstart supports macOS or Linux. The full local decision model is documented for Apple Silicon macOS: 16 GB unified memory minimum, 24 GB recommended, 32 GB for heavier local work. First install wants about 10 GB free disk; updates and rollback want about 15 GB. The Q4_K_M checkpoint is 5.17 GiB.\n\nOfficial docs last checked agent baselines on 2026-08-26. OpenClaw was listed as 2026.7.1-2. Today's host may be v2026.12.22 — install, then validate. Open a new shell after the installer so `aif` is on PATH.",
+          "content": "The public CLI quickstart supports macOS or Linux. The full local decision model is documented for Apple Silicon macOS: 16 GB unified memory minimum, 24 GB recommended, 32 GB for heavier local work. First install wants about 10 GB free disk; updates and rollback want about 15 GB. The Q4_K_M checkpoint is 5.17 GiB.\n\nOfficial docs last checked agent baselines on 2026-08-26. OpenClaw was listed as 2026.7.1-2. Today's host may be v2026.12.25 — install, then validate. Open a new shell after the installer so `aif` is on PATH.",
           "commands": [
             "curl -fsSL https://aif.harden.run/install.sh | sh",
             "",
@@ -7735,7 +7736,7 @@
           "title": "Pin OpenClaw and validate",
           "titleEn": "Pin OpenClaw and validate",
           "estimatedTime": "2 min",
-          "content": "Need OpenClaw first? Install it from the CanFly.ai guide, then come back. For a detected agent, `aif configure` is enough. To choose OpenClaw and validate the local protection service, use the official selector.\n\nA pass means the OpenClaw integration is configured and the local service is reachable. It does not certify every later OpenClaw release. Official baseline is 2026.7.1-2 (checked 2026-08-26). Re-run validate on v2026.12.22.",
+          "content": "Need OpenClaw first? Install it from the CanFly.ai guide, then come back. For a detected agent, `aif configure` is enough. To choose OpenClaw and validate the local protection service, use the official selector.\n\nA pass means the OpenClaw integration is configured and the local service is reachable. It does not certify every later OpenClaw release. Official baseline is 2026.7.1-2 (checked 2026-08-26). Re-run validate on v2026.12.25.",
           "commands": [
             "# Official OpenClaw selector (docs.harden.run/integrations/configure)",
             "aif configure --agent openclaw --validate",
@@ -7754,7 +7755,7 @@
           "tips": [
             "OpenClaw coverage is bridge + block-and-steer, not native hooks.",
             "Claude Code / Codex / Cursor selectors exist, but this CanFly.ai page stays on OpenClaw.",
-            "If validate fails on v2026.12.22, treat that as a recheck — do not invent a workaround flag."
+            "If validate fails on v2026.12.25, treat that as a recheck — do not invent a workaround flag."
           ],
           "troubleshooting": {
             "title": "OpenClaw",
@@ -7764,7 +7765,7 @@
                 "a": "Install OpenClaw first: /learn/ollama-openclaw or `ollama launch openclaw`. Then rerun `aif configure --agent openclaw --validate`."
               },
               {
-                "q": "Validate fails on OpenClaw v2026.12.22",
+                "q": "Validate fails on OpenClaw v2026.12.25",
                 "a": "Official docs last checked 2026.7.1-2 on 2026-08-26. Run aif status and aif doctor. Recheck after an AIF or OpenClaw release before a production workflow."
               }
             ]
@@ -7871,7 +7872,7 @@
       ],
       "faq": [
         {
-          "q": "Does Harden AIF work with OpenClaw v2026.12.22?",
+          "q": "Does Harden AIF work with OpenClaw v2026.12.25?",
           "a": "Official docs last checked OpenClaw 2026.7.1-2 on 2026-08-26 and say to recheck after an AIF or agent release. Run `aif configure --agent openclaw --validate` on today's host. Do not treat an old baseline as a guarantee."
         },
         {
@@ -7922,6 +7923,7 @@
           "expectedResult": "You know Grok 4.7 is a hosted xAI model for agents — not a local Ollama pull, not Grok Bot, and not Fast.",
           "tips": [
             "Grok 4.6 stays selectable in OpenClaw at the same $2/$6 list price. This page is the current card.",
+            "Grok 5 Beta is selected-enterprise only: `openclaw models set xai/grok-5-beta` after `openclaw models list --provider xai` / `--refresh`. Default stays 4.7.",
             "Grok 4.7 Fast is Cursor / Grok Build only. Do not invent a Fast slug on CanFly.ai.",
             "Do not invent a local ollama pull — Grok 4.7 is hosted."
           ],
@@ -8152,6 +8154,10 @@
         {
           "q": "My config still says xai/auto",
           "a": "That alias is retired. Run `openclaw doctor --fix` or set `openclaw models set xai/grok-4.7`."
+        },
+        {
+          "q": "Should I open a Grok 5 page?",
+          "a": "No. Grok 5 Beta (`grok-5-beta`) is limited to selected enterprise teams (576k; list $2/$6, beta $1/$3). OpenClaw: `openclaw models set xai/grok-5-beta` after `openclaw models list --provider xai` / `--refresh`. Static catalog still defaults `xai/grok-4.7`. OpenRouter `x-ai/grok-5-beta` 404. Do not open a Grok 5 page."
         }
       ]
     },
@@ -9259,7 +9265,7 @@
           ],
           "expectedResult": "You know ClawHub is the OpenClaw registry — native openclaw skills / plugins commands first, clawhub CLI for publish.",
           "tips": [
-            "Host on this run: OpenClaw v2026.12.22 (npm latest). Skills and plugins commands work on current latest.",
+            "Host on this run: OpenClaw v2026.12.25 (npm latest). Skills and plugins commands work on current latest.",
             "Control UI also browses official and ClawHub sources. That is not a second product page.",
             "Do not invent ollama launch clawhub."
           ],
@@ -9361,7 +9367,7 @@
             "title": "Plugins",
             "items": [
               {
-                "q": "Do I need clawhub: on v2026.12.22?",
+                "q": "Do I need clawhub: on v2026.12.25?",
                 "a": "Current builds default package names to ClawHub. The explicit clawhub: prefix still works and is the CanFly.ai pin so older hosts do not hit npm by mistake."
               },
               {
